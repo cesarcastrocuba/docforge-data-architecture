@@ -253,6 +253,11 @@ sources:
     publisher: "National Institute of Standards and Technology"
     date: "2020"
     url: "https://doi.org/10.6028/NIST.SP.800-57pt1r5"
+  - id: olh-gdpr-12
+    title: "Regulation (EU) 2016/679 (GDPR), Article 12(3): one month to act on a data subject's request"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
   - id: kr-gdpr-17
     title: "Regulation (EU) 2016/679 (GDPR), Article 17: Right to erasure"
     publisher: "European Union"

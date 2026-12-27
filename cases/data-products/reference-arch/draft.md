@@ -120,7 +120,7 @@ Every output port has a contract, versioned with the product. Consumers register
 | Semantics | *Net sales* read from the semantic layer's metric; *web returns* as its own measure for the Commerce view | Metric reference checked at publication |
 | Quality | Completeness of at least 99.5 % of orders per day against the order platform | Quality rule each run |
 | Service level | Updated within one hour; available 99.5 % | Product observability |
-| Terms | Internal use; class "internal", no personal fields; kept seven years | Policies as code |
+| Terms | Internal use; class "internal", no personal fields; kept for the retention class of accounting records set by governance | Policies as code |
 
 : The contract of one product, in its five sections {#tbl-contract}
 
