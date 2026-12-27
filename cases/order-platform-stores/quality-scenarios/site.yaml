@@ -1,0 +1,6 @@
+summary: "Twelve scenarios for the order platform's peak, four versions in eighteen months, and the two Black Fridays that each added a scenario nobody had written."
+section: "3.6, 5.6, 6.6, 10.6"
+shows:
+  - "A utility tree, a scenario catalogue and fitness functions generated from one data file"
+  - "Peak results read against each scenario, including the ones that failed"
+  - "Scenarios that test where two stores meet, not one store alone"

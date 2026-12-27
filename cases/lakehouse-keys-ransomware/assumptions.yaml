@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: lakehouse-keys-ransomware
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group and the acquired Vantmoor chain; the acquired chain's directory switched off in 2026 (security architecture cases), with a local administrator account from it left on its three head-office file servers"
+    used_in: [case, postmortem]
+    why: "The handbook says the attack came through an administrator account of the acquired chain's old domain; the published security architecture cases switch that directory off in 2026."
+    status: proposed
+  - id: calendar
+    value: "encryption standard 31 January 2028; decision record 25 February 2028; migration March to May 2028; recovery tiers 28 April 2028; keys live 31 May 2028; restore test 13 July 2028; escrow fixed 20 July, note 21 July 2028; file restore test 16 May 2028; ransomware Monday 18 September 2028 at 09:40; last snapshot Sunday 20:00; main shares back Tuesday 11:00; all shares Wednesday 08:00; postmortem 6 October 2028; vault tests 9 and 16 November 2028; recovery plan 2.0 on 24 November 2028; full-scale file restore February 2029; first annual key rotation May 2029"
+    used_in: [case, adr, postmortem, bcdr]
+    why: "The handbook gives four months, six weeks and one Monday morning, not dates; the encryption standard and tiers follow the data governance cases."
+    status: proposed
+  - id: restore-figures
+    value: "split of the 4.2 million files and 9 TB into four data sets; 140 files a second with 24 streams on a sample of 420,000 files on the vault's file service; 0.7 million files unread for seven years; the May test with one folder of 40 GB; objectives and test results of the services in the plan; store planning and supplier contracts moved to tier 2"
+    used_in: [bcdr, postmortem]
+    why: "The handbook gives the totals, 15, 50 and 38 files a second, and the lessons, not these figures."
+    status: proposed
+  - id: incident-details
+    value: "three file servers; the account's password unchanged since the directory was switched off; users reported at 10:05; servers disconnected at 10:30; endpoint detection without alerting for servers outside monitoring scope; restore started 15:30 with one stream and 24 streams from 17:10"
+    used_in: [postmortem]
+    why: "The handbook gives the attack, the options, the outcome and the restore rates, not these details."
+    status: proposed

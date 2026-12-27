@@ -21,4 +21,27 @@ The [library](https://cesarcastrocuba.github.io/handbooks-hub/) lists the handbo
 
 ## Cases
 
-Cases are added by pull request, one folder per case under `cases/`.
+| Case | The question | Documents |
+| --- | --- | --- |
+| [Four stores and two regions for the order platform](cases/order-platform-stores/case.md) | Which stores should hold orders, baskets, order search and stock for five times the average load, and what does each copy promise to the screens that read it? | Technology evaluation, decision record, data architecture, quality scenarios |
+| [One lakehouse instead of three platforms](cases/one-lakehouse/case.md) | How can three divisions move to one analytical platform before two support dates without carrying unused data and logic with them? | Business case, migration plan, postmortem |
+| [Twelve data products and a feed that went quiet](cases/data-products/case.md) | Which data products come first, on which common architecture, and what must a product prove before others depend on it? | Reference architecture, readiness review, postmortem |
+| [A product graph and four thousand fridges](cases/specialized-stores/case.md) | When is a question worth a specialized store, and what must its model say so that the answers keep their meaning? | Technology evaluation, decision record, postmortem |
+| [Keys for the lakehouse and a Monday of ransomware](cases/lakehouse-keys-ransomware/case.md) | How is data protected by keys the retailer controls without making them the reason a restore fails, and how long does a restore really take? | Decision record, postmortem, recovery plan |
+| [Thirty-eight thousand procedures for the store assistant](cases/procedures-index/case.md) | Where should the vectors live, and how does a library built for browsing become an index that shows no one more than they may see? | Technology evaluation, data architecture, postmortem |
+
+## Building
+
+```bash
+make check    # build every document of every case
+make site     # build and check the whole site
+```
+
+Each case folder holds `case.md`, the brief, `assumptions.yaml`, the figures the handbook does not
+give, and one folder per document named by its DocForge type. Sources cited with `[@id]` are in
+[`resources/sources.yaml`](resources/sources.yaml).
+
+## Licence
+
+The cases and documents are licensed under CC BY-SA 4.0 ([`LICENSE`](LICENSE)); the build code under
+MIT ([`LICENSE-CODE`](LICENSE-CODE)). See [`NOTICE.md`](NOTICE.md).

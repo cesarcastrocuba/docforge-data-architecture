@@ -1,0 +1,6 @@
+summary: "How lakehouse tables and 4.2 million files are recovered after the two findings of 2028: keys from both regions first, and restore times in files per second as well as bytes."
+section: "17.6, 18.1, 18.3, 18.6"
+shows:
+  - "Recovery objectives from governance's tiers, in recovery order with their dependencies"
+  - "A restore table in files per second, at the incident's rate and at the tested one"
+  - "A tested rate kept out of decisions until a full-scale test confirms it"

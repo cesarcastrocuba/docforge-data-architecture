@@ -1,0 +1,13 @@
+time,event,source
+2028-08-12T14:05:00+02:00,The store gateway loses its connection to the cloud after a router restart by the store's network provider and begins to buffer readings locally,Gateway log
+2028-08-12T14:20:00+02:00,The compressor of seafood cabinet 14 stops; the cabinet reads 2.1 degrees,Gateway buffer
+2028-08-12T14:48:00+02:00,The cabinet crosses its threshold of 5 degrees; no event reaches the alarm processor,Gateway buffer
+2028-08-12T15:07:00+02:00,The connection returns; the gateway sends 62 minutes of buffered readings from all 22 cabinets of the store,Gateway log
+2028-08-12T15:08:00+02:00,The alarm processor receives the readings behind its watermark and treats them as history; no alarm,Stream processor log
+2028-08-12T15:10:00+02:00,The cabinet reads 9 degrees; live readings above the threshold reach the alarm processor; the rule fires on a crossing of the threshold and sees none,Time-series tables
+2028-08-12T15:40:00+02:00,A staff member restocking the cabinet finds the seafood warm and calls the store manager,Store incident form
+2028-08-12T16:05:00+02:00,The store manager removes the seafood from sale; about 4000 euros of goods discarded,Store incident form
+2028-08-12T17:30:00+02:00,Maintenance on call confirms a failed compressor; the cabinet is emptied and closed,Maintenance ticket
+2028-08-14T11:00:00+02:00,Compressor replaced; the cabinet reaches 2 degrees and is restocked,Maintenance ticket
+2028-08-16T10:00:00+02:00,Data team finds 37 gateway disconnections longer than five minutes in all stores since April; none had coincided with a warming cabinet until this one,Gateway logs
+2028-09-01T10:00:00+02:00,Postmortem review with store operations; food safety; maintenance and the data team,Postmortem

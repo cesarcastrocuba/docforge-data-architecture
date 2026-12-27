@@ -1,0 +1,36 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: order-platform-stores
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group and the acquired Vantmoor chain, the retailer of the other case sites; the cutover of order and stock to the cloud on 26 and 27 September 2026 with the first slice of the ERP programme, as in the enterprise architecture cases; the old ordering system in the owned data centre; the data platform team of fourteen"
+    used_in: [case, tech-eval]
+    why: "The handbook leaves the retailer unnamed and gives no reason for the date of the replacement."
+    status: proposed
+  - id: calendar
+    value: "store evaluation 1 March to 9 April 2026, weights agreed 1 March, proof 15 to 26 March; data architecture 1.0 on 2 July 2026; go-live with the cutover of 26 and 27 September 2026; Black Friday 27 November 2026; tech-eval 1.1 and scenarios 1.1 on 8 December 2026; basket complaints in April 2027; decision record 0001 on 28 April 2027; stock project and proof April to August 2027; data architecture 1.1 and scenarios 1.2 on 12 May 2027; scaling work July and August 2027; Black Friday 26 November 2027; read path rule from 2 December 2027; Supply Chain approves the buffer on 7 December 2027; ADR note 9 December 2027; data architecture and scenarios 2.0 on 15 December 2027; the regional incident of the old stock service on 18 January 2027"
+    used_in: [case, tech-eval, adr, data-architecture, quality-scenarios]
+    why: "The handbook gives the sequence of events and relative years, not dates."
+    status: proposed
+  - id: access-patterns
+    value: "the 18 patterns grouped as 5 order, 4 basket, 5 search and 4 event patterns; the order database's log retention of 24 hours of stoppage; the stock reservation as a call to the stock service, recorded by the order"
+    used_in: [tech-eval, data-architecture]
+    why: "The handbook gives 18 patterns and the four group targets, not the split."
+    status: proposed
+  - id: scores
+    value: "the anchors, the scores of the three designs, the five other weight sets and their totals; placement at 190 ms with baskets and search on the order database and 96 ms under consensus; masked copies of a year of orders"
+    used_in: [tech-eval, quality-scenarios, case]
+    why: "The handbook gives the weights for orders, the three designs and the proof measures of the chosen design."
+    status: proposed
+  - id: data-design
+    value: "entity owners and stewards, retention per entity (two years after account closure for order personal data, agreed with the data protection officer; seven days on the stream; reservations 90 days after release), recovery tiers per store (order database and stock tier 1, baskets and search tier 3), reindex in about 6 hours, basket conflict threshold of 0.1 % of writes, under 1 % of reads sent back to the primary by the 60-second rule"
+    used_in: [data-architecture, quality-scenarios, tech-eval]
+    why: "The handbook gives the stores, their measures and the failures, not the catalogue around them."
+    status: proposed
+  - id: scenarios
+    value: "the business goal, the twelve scenarios' measures beyond the handbook's targets, importance and difficulty ratings, fitness functions (2 million test orders, 10,000 paired writes, isolation drill in two stores), owners and review rhythms"
+    used_in: [quality-scenarios]
+    why: "The handbook gives the targets and results of the peaks, not a scenario set."
+    status: proposed

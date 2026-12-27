@@ -1,0 +1,6 @@
+summary: "Ransomware encrypted 4.2 million files of the acquired chain; the clean restore lost 14 hours of changes, and a plan of six hours took thirty-one because files, not bytes, set the pace."
+section: "18.6"
+shows:
+  - "A restore plan compared with what happened, line by line"
+  - "Three ways to recover, including the one rejected by policy"
+  - "A limit that only a realistic test sample would have shown"

@@ -1,0 +1,7 @@
+id,action,type,priority,owner,due,status,ticket
+FS-01,"Remove every local administrator account left from the acquired chain's old domain on all its remaining servers; verified by a scan of local accounts",prevent,p0,Acquired chain IT,2028-09-29,done,SEC-512
+FS-02,"Restore tests for file data use a sample with the real distribution of file sizes and counts; verified by the next quarterly test",detect,p1,Lead of the data platform team,2028-11-15,open,DP-401
+FS-03,"Restore plans state files per second and the target service's metadata limits as well as bytes per second; verified in the recovery plan 2.0",process,p1,Data architect; platform,2028-11-24,open,DP-402
+FS-04,"Move the acquired chain's file data into the recovery vault's scope with pulled immutable copies; verified by a restore from the vault",prevent,p1,Head of infrastructure,2028-11-30,open,DP-403
+FS-05,"Review shares unread for seven years for deletion with their departments before the next test; verified by the count of files to restore",prevent,p2,Data governance office,2028-12-15,open,DG-77
+FS-06,"Check every tier-2 data set made of many files against its RTO at measured files per second; verified in the recovery plan 2.0",detect,p1,Data architect; platform,2028-11-24,open,DP-404

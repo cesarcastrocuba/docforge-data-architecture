@@ -1,0 +1,7 @@
+criterion,group,weight,Extend the relational fits table,Graph extension in the relational engine,Dedicated graph database as derived store
+Fit to the multi-hop questions,Functional Suitability,25,1,3,5
+Latency of the product page queries,Performance Efficiency,15,2,2,5
+Operational effort and skills,Maintainability,20,5,4,2
+Data flows and ownership,Reliability,15,4,4,3
+Cost over three years,Cost,10,5,4,3
+Standard query language and exit,Portability,15,4,4,4

@@ -1,0 +1,7 @@
+criterion,group,weight,Dedicated vector database for both,Extensions of existing stores,One search engine for both
+Product search with filters on live stock,Functional Suitability,20,3,5,2
+Procedure retrieval with hybrid search and permissions,Functional Suitability,25,3,5,5
+Operational effort and engines,Maintainability,20,2,5,4
+Headroom for growth,Performance Efficiency,15,5,2,4
+Cost over three years,Cost,10,3,5,4
+Start within three months,Time,10,3,5,4

@@ -1,0 +1,6 @@
+summary: "The Five Case Model business case that asked the executive committee for one lakehouse, with the sensitivity that showed how much of its value depended on the compute estimate."
+section: "13.6, 11.6, 12.6"
+shows:
+  - "Long list and short list of options against critical success factors, generated from data files"
+  - "Benefits as costs avoided against keeping three platforms, with refreshes avoided counted once"
+  - "A sensitivity table that names the estimate the case depends on most"

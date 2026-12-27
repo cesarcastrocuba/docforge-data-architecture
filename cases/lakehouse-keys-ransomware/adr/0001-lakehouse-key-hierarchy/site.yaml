@@ -1,0 +1,6 @@
+summary: "About 30 customer-managed keys for 0.9 petabytes in two regions, per domain and class, with a key per backup generation that makes deletion reach the backups, and a note on the regional key that was never escrowed."
+section: "17.3, 17.5, 17.6"
+shows:
+  - "A key hierarchy chosen between one key and 7.2 million"
+  - "Deletion in backups by destroying one key per generation"
+  - "A restore test that found what an inventory list could not"

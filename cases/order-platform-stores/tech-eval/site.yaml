@@ -1,0 +1,6 @@
+summary: "Three designs for the order platform's data compared on 18 access patterns, a two-week proof at Black Friday volume, and an addendum on what the proof had not measured."
+section: "3.5, 3.6, 6.6"
+shows:
+  - "Constraints kept apart from scored criteria, with weights agreed before the scores"
+  - "A sensitivity analysis over six weight sets"
+  - "An evaluation corrected after the first peak, with the approved sections left as they were"

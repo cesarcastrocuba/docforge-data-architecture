@@ -1,0 +1,6 @@
+summary: "Forty stores' sales stopped arriving for 26 hours after a certificate change, every job succeeded, and replenishment ordered twice on frozen data."
+section: "22.6"
+shows:
+  - "A silent failure in which each component worked as designed"
+  - "A readiness item accepted for one kind of consumer and failed by another"
+  - "Three ways to prevent a repeat, and why job monitoring was not one of them"

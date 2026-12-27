@@ -1,0 +1,12 @@
+time,event,source
+2027-09-14T11:00:00+02:00,During a drive migration an HR coordinator adds the group "all staff; temporary" with read access to the drive "HR procedures" to share one approved document,Collaboration suite audit log
+2028-01-22T23:00:00+01:00,First full run of the index; the HR procedures drive is indexed with about 230 draft documents readable by the temporary group,Indexing pipeline log
+2028-02-07T07:00:00+01:00,Pilot of the whole library starts in 24 stores,Pilot plan
+2028-02-16T14:20:00+01:00,First answer in the pilot that cites an HR draft; nobody reports it,Assistant query log
+2028-03-22T10:12:00+01:00,A store employee asks about holiday rules; the answer cites a draft on shift allowances that has not been announced and links to a drive the employee never opened,Assistant query log
+2028-03-22T10:40:00+01:00,The store manager calls the service desk; incident opened,Service desk
+2028-03-22T11:25:00+01:00,The index team finds the temporary group on the drive; the drive owner removes it,Incident record
+2028-03-22T11:30:00+01:00,The permission sync removes the group from the access fields; the drafts no longer appear in answers,Index log
+2028-03-23T16:00:00+01:00,The HR drafts move to a separate drive outside the index; HR informed of the 17 answers that cited drafts during the pilot,Incident record
+2028-03-24T15:00:00+01:00,Rule in the pipeline: documents without a status are never indexed; all 14 drives checked for groups granting all staff,Change record
+2028-04-07T10:00:00+02:00,Postmortem review with HR; the drive owners; the data protection officer and the governance office,Postmortem

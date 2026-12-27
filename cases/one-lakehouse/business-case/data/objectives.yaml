@@ -1,0 +1,5 @@
+- {id: SO-1, objective: Report all three divisions from one analytical platform, measure: Analytical platforms in use, target: "1", by: 2028-10-31}
+- {id: SO-2, objective: Retire the on-premises warehouse before its hardware support ends, measure: Warehouse switched off and its logic archived, target: "Done", by: 2028-10-31}
+- {id: SO-3, objective: Retire the Hadoop cluster before its distribution loses support, measure: Cluster switched off and its disks sanitized, target: "Done", by: 2028-09-30}
+- {id: SO-4, objective: Keep one copy of each analytical data set, measure: Copies of sales history, target: "1", by: 2028-10-31}
+- {id: SO-5, objective: Keep reporting fast, measure: Top 30 dashboards answering within five seconds, target: "30 of 30", by: 2028-10-31}

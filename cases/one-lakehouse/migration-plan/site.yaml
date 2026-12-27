@@ -1,0 +1,6 @@
+summary: "The plan that moved three analytical platforms into one lakehouse by usage, in four versions, each written after something usage had not shown."
+section: "11.6, 12.6, 13.6"
+shows:
+  - "An inventory of workloads and a strategy summary generated from one data file"
+  - "Retirement by usage, with notices, a read-only period and a usage window per kind of content"
+  - "Cutover gates, rollback until switch-off and decommissioning with archived logic"

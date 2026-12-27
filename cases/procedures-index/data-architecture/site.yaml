@@ -1,0 +1,6 @@
+summary: "How 38,000 documents in 14 drives and two file shares become 410,000 passages with access fields, and what each change in a source does to the index, in three versions."
+section: "9.6, 21.1, 21.3, 21.6"
+shows:
+  - "Entities, owners and classes generated from a CSV file, with the index owning only what it can rebuild"
+  - "A lifecycle table from source event to index, with targets and measured values"
+  - "Two fields added after two incidents: draft status and validity"

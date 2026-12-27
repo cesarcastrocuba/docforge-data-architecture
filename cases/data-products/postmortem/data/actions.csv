@@ -1,0 +1,8 @@
+id,action,type,priority,owner,due,status,ticket
+FEED-01,"Replenishment checks the freshness of each store group's sales before it orders and skips a group older than three hours; planners are told; verified by withholding one group's files in the test environment",mitigate,p0,Supply Chain replenishment,2029-03-16,done,DP-311
+FEED-02,"Alert when a source delivers no file for two hours in its opening hours; verified by stopping the acquired stores' test transfer",detect,p0,Lead of the data platform team,2029-03-09,done,DP-312
+FEED-03,"Freshness and volume monitors per source and per store group on about 60 data sets critical for monitoring, each with an owner; a runbook and a severity; verified by a replay of the incident's files",detect,p1,Lead of the data platform team,2029-04-27,open,DP-313
+FEED-04,"Baselines that know store opening days and regional holidays, fed by a calendar that store operations keeps; verified on the Easter week",detect,p1,Head of store operations,2029-04-13,open,DP-314
+FEED-05,"Certificate changes on the acquired chain's transfer server announced to the data platform team five working days before; verified by the next renewal",prevent,p1,Acquired chain IT,2029-04-30,open,DP-315
+FEED-06,"Readiness reviews ask whether every consumer that acts on a product or on its sources stops on stale input; verified at the next product review",process,p1,Lead data architect,2029-03-30,open,DP-316
+FEED-07,"Notices to consumers of a late source found from lineage, not from the registered list only; verified by a test notice on one source",mitigate,p2,Lead of the data platform team,2029-05-31,open,DP-317

@@ -1,0 +1,6 @@
+summary: "Three designs for product compatibility compared on four multi-hop questions and a two-week trial, with an addendum on the edge type nobody had defined."
+section: "7.2, 7.5, 7.6"
+shows:
+  - "Questions written before the options, and a latency constraint kept apart from the scores"
+  - "A sensitivity analysis that the recommendation loses under two weight sets, and why it stands"
+  - "An evaluation corrected after a wrong recommendation, with the approved sections left as they were"

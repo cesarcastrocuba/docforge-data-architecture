@@ -1,0 +1,11 @@
+entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
+Order,Commerce,Head of digital commerce,"Data architect, order platform",confidential,Order database (relational),Personal fields two years after account closure; accounting fields for the statutory period,"Accuracy; Completeness; Uniqueness"
+Order line,Commerce,Head of digital commerce,"Data architect, order platform",internal,Order database (relational),As the order,"Accuracy; Completeness"
+Payment record,Finance,Finance partner,"Data architect, order platform",confidential,Order database (relational),Statutory period; token and amount only,"Accuracy; Consistency"
+Basket,Commerce,Head of digital commerce,Basket service team,confidential,Basket store (key-value),30 days after last activity,"Completeness; Timeliness"
+Basket change event,Commerce,Head of digital commerce,Data platform team,confidential,Event stream (derived),Seven days on the stream; analytics copy by the lakehouse rules,"Completeness; Timeliness"
+Order event,Commerce,Head of digital commerce,Data platform team,confidential,Event stream (derived from the order log),Seven days on the stream,"Completeness; Timeliness"
+Order search document,Commerce,Head of customer service,Data platform team,confidential,Search index (derived),Rebuilt from the order database at any time,"Timeliness; Consistency"
+Stock position,Supply Chain,"Supply Chain, owner of available stock",Stock service team,internal,Stock tables (distributed SQL),Current value; history in the lakehouse,"Accuracy; Timeliness"
+Stock reservation,Supply Chain,"Supply Chain, owner of available stock",Stock service team,internal,Stock tables (distributed SQL),Until fulfilled or released; then 90 days,"Accuracy; Uniqueness"
+Location home region,Reference,"Supply Chain, owner of available stock",Stock service team,internal,Location register,While the location trades,"Validity; Consistency"

@@ -1,0 +1,6 @@
+summary: "The data of the order platform after two Black Fridays: owners, every copy with its writer, lag and rebuild, recovery per store, and the two guarantees rewritten where stores met."
+section: "3.6, 5.6, 6.6, 10.6"
+shows:
+  - "A register of copies: one system of record and its derived stores, each with an allowed lag and a rebuild path"
+  - "Consistency stated per read path, including read-your-writes after an order"
+  - "Concurrent writers with a merge rule, and buffered sources in a multi-region design"

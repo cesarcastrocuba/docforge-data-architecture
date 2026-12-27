@@ -1,0 +1,7 @@
+id,action,type,priority,owner,due,status,ticket
+HRD-01,"Remove the temporary group and move the HR drafts to a drive outside the index; verified by a query for each draft as a store employee",mitigate,p0,HR procedures drive owner,2028-03-23,done,AS-201
+HRD-02,"Never index a document without a status, whatever its permissions; verified by indexing a test document without a status in an open drive",prevent,p0,"Data architect, search and AI",2028-03-24,done,AS-202
+HRD-03,"Monthly review of the permissions of all 14 drives by their owners, with the list of groups the index holds for each drive",prevent,p1,Head of store operations,2028-04-30,open,AS-203
+HRD-04,"Alert on any new group that grants read access to all staff; the index syncs it only after the drive owner confirms",detect,p1,Lead of the data platform team,2028-04-28,open,AS-204
+HRD-05,"Before the whole library opens, a report per drive of the documents that the broadest group can read, reviewed by the owner",prevent,p1,"Data architect, search and AI",2028-05-19,open,AS-205
+HRD-06,"Answers that cite a drive the employee has never opened are sampled weekly for review during the first three months of the whole library",detect,p2,Store assistant team,2028-06-01,open,AS-206

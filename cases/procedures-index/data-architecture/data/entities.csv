@@ -1,0 +1,8 @@
+entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
+Source document,Store operations,Owner of each drive,"Data architect, search and AI",internal,Collaboration suite drives and two file shares,As the source; the index keeps nothing the source has deleted,"Validity; Timeliness"
+Drive,Store operations,Head of store operations,Lead of the data platform team,internal,Collaboration suite,As the source,"Completeness"
+Passage,Store operations,"Data architect, search and AI",Store assistant team,internal,Search index (derived),Until its document is deleted or superseded; rebuilt from sources,"Accuracy; Timeliness; Consistency"
+Access field,Store operations,Owner of each drive,Lead of the data platform team,confidential,Collaboration suite groups (copied every five minutes),As the passage,"Timeliness; Accuracy"
+Document status,Store operations,Owner of each drive,Data governance office,internal,Collaboration suite document status,As the source,"Validity; Timeliness"
+Exclusion record,Data protection,Data protection officer,"Data architect, search and AI",confidential,Indexing pipeline log,Two years,"Completeness"
+Evaluation question,Store operations,Store assistant team,"Data architect, search and AI",internal,Evaluation set repository,While the procedure is valid,"Accuracy"
