@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: data-products
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, 220 stores: 180 own and 40 of the acquired Vantmoor chain; one lakehouse since January 2028; the acquired stores' tills still export hourly files through the acquired chain's file transfer server"
+    used_in: [case, reference-arch, readiness, postmortem]
+    why: "The handbook leaves the retailer unnamed and gives the 40 stores' separate feed without dates."
+    status: proposed
+  - id: calendar
+    value: "review of questions February to March 2028; twelve products approved Tuesday 4 April 2028; reference architecture 1.0 on 28 April 2028, 1.1 on 30 March 2029, 1.2 on 25 May 2029; readiness review 19 and 21 September 2028; first three products live Monday 2 October 2028; feed stopped Monday 5 March 2029 at 12:40, found Tuesday 6 March at 15:10, backlog loaded 17:05, resolved Thursday 8 March; postmortem 23 March 2029; reconciliation 19 April 2029; glossary decision 10 May 2029; nine products live by January 2030"
+    used_in: [case, reference-arch, readiness, postmortem]
+    why: "The handbook gives the first and second year of the programme and a Tuesday afternoon, not dates."
+    status: proposed
+  - id: readiness-items
+    value: "eleven first consumers; contracts checked from 28 August 2028; a test breaking change on 12 September; recomputation of August 2028 in 40 minutes; month-end run 2 h 10 min against 2 h; nine finance extracts, six retiring; freshness of online orders within one hour and of the finance products by 06:00"
+    used_in: [readiness, reference-arch]
+    why: "The handbook gives the products and their state at the end of year two, not a readiness review."
+    status: proposed
+  - id: incident-details
+    value: "replenishment runs at 02:00 and 14:00; 27 hourly files resent; the till export keeps a week of files; about 38,000 euros of fresh goods written off; two consumers found later by lineage; thin shelves of some ambient goods in six stores; an alert after two hours without a file; a stop when a store group's sales are older than three hours"
+    used_in: [postmortem, reference-arch, case]
+    why: "The handbook gives 26 hours, two replenishment runs, a 9 % drop and a partial write-off, not these figures."
+    status: proposed
+  - id: platform-rules
+    value: "incompatible changes run beside the old version for at least three months; pilots for at most six months without consumers outside the domain; review for retirement after six months without consumers; retention seven years for finance products; online orders contract at version 3 in May 2029"
+    used_in: [reference-arch]
+    why: "The handbook describes versioning, pilots and retirement without durations."
+    status: proposed

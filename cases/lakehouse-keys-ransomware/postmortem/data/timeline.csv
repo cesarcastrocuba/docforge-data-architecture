@@ -1,0 +1,14 @@
+time,event,source
+2028-05-16T10:00:00+02:00,Restore test of the file servers: one folder of 40 GB of large files restored at the planned bandwidth; the throughput plan promises about 6 hours for 9 TB,Restore test report
+2028-09-17T20:00:00+02:00,Last nightly immutable snapshot of the file servers in the separate backup account,Backup system
+2028-09-18T09:40:00+02:00,Ransomware starts encrypting the file servers through the local administrator account kept from the acquired chain's old domain,Endpoint detection
+2028-09-18T10:05:00+02:00,Users in the former head office report unreadable files; the service desk opens a major incident,Service desk
+2028-09-18T10:30:00+02:00,The file servers are disconnected from the network; the retailer's own stores and systems show no sign of the attack,Incident record
+2028-09-18T12:00:00+02:00,Incident team rejects paying and restoring in place; chooses Sunday's snapshot into new managed file services in a clean network; entropy signal of the backup system confirms the snapshot clean,Incident record
+2028-09-18T15:30:00+02:00,Restore starts with one stream; about 15 files a second,Restore log
+2028-09-18T17:10:00+02:00,24 parallel streams by department; the file service's limit on metadata operations caps the total at about 50 files a second; with the scan reading restored files at the same time about 39 a second are sustained,Restore log
+2028-09-19T11:00:00+02:00,Store planning and supplier contracts; restored by Monday night and scanned overnight; opened to users with their main department shares,Incident record
+2028-09-19T22:40:00+02:00,Restore of all 4.2 million files complete after about 31 hours,Restore log
+2028-09-20T08:00:00+02:00,All shares open after the scan found no infected file in the restored data,Incident record
+2028-09-20T16:00:00+02:00,General counsel decides on the data protection officer's advice: breach of availability recorded in the register; no notification to the authority; employees informed,Breach register
+2028-10-06T10:00:00+02:00,Postmortem review with the incident team; the platform team and the acquired chain's IT,Postmortem

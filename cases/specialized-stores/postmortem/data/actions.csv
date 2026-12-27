@@ -1,0 +1,8 @@
+id,action,type,priority,owner,due,status,ticket
+CAB-01,"The gateway raises a local alarm on the store's own panel when a cabinet crosses its threshold, independent of the cloud; verified by warming a test sensor with the connection cut",mitigate,p0,Store systems team,2028-08-25,done,ST-141
+CAB-02,"A heartbeat per cabinet: no reading for five minutes raises an alarm in the cloud, sent to the store's duty phone and the regional on-call over the mobile network, never only to the store's panel; verified by cutting a test store's connection",detect,p0,Data architect; store systems,2028-08-25,done,ST-142
+CAB-03,"The stream processor alarms on late readings that cross thresholds, marked as late; verified by replaying the gateway buffer of 12 August",detect,p1,Data architect; store systems,2028-09-15,open,ST-143
+CAB-04,"Rule for all alarm designs: the absence of data is detected, not only bad values; added to the design review checklist",process,p1,Lead data architect,2028-09-08,open,ST-144
+CAB-05,"Gateway disconnections longer than five minutes reported to store operations each week with the stores' network provider",detect,p2,Head of store operations,2028-09-30,open,ST-145
+CAB-06,"The quarterly alarm test includes a test with the connection cut",process,p2,Store systems team,2028-10-31,open,ST-146
+CAB-07,"Gateways in stores with fish and meat cabinets get a second connection over the mobile network, and planned router work is announced to store systems; verified by a router restart in a pilot store",prevent,p2,Store systems team,2028-11-30,open,ST-147

@@ -1,0 +1,13 @@
+time,event,source
+2027-01-11T09:00:00+01:00,The tax department runs the annual VAT reconciliation for one country for 2026,Warehouse job history
+2027-11-08T10:00:00+01:00,Usage analysis of the warehouse over 1 May to 31 October 2027: about 640 of 1900 reports used; the VAT reconciliation is not among them,Migration plan 1.0
+2027-11-15T09:00:00+01:00,First notice to the owners of about 1260 unused reports; the VAT reconciliation's notice goes to its owner's mailbox,Notice log
+2028-01-10T09:00:00+01:00,The tax department runs the annual VAT reconciliation for 2027 on the warehouse; nobody repeats the usage analysis,Warehouse job history
+2028-01-17T09:00:00+01:00,Second notice; 23 reports are saved by objections; nobody objects for the VAT reconciliation,Notice log
+2028-10-31T18:00:00+01:00,The warehouse is switched off after two parallel monthly closes,Cutover record
+2028-12-05T10:15:00+01:00,The tax department asks for the annual VAT reconciliation of 2027 for the authority's check; the report is not in the lakehouse,Service desk ticket
+2028-12-05T15:00:00+01:00,The data team finds the report's logic in a stored procedure of the switched-off warehouse,Incident channel
+2028-12-06T08:00:00+01:00,The warehouse's last backup is restored to a temporary server; the procedure is extracted,Incident channel
+2028-12-09T17:30:00+01:00,The report is rebuilt on the lakehouse and reconciled with the procedure's output for 2026 and 2027; the tax department accepts it,Acceptance record
+2028-12-10T12:00:00+01:00,The reconciliation is submitted one day before the authority's deadline,Tax department
+2028-12-13T16:00:00+01:00,All stored procedures of the warehouse are exported to readable text and archived; 37 more are found to have been used by no migrated report,Archive record

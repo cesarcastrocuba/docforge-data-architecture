@@ -1,0 +1,10 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Key services and escrowed lakehouse keys,1,4h,1h,0m,multi-site,,2028-11-09,pass
+Backup catalog and backup accounts,1,4h,1h,5min,multi-site,,2028-11-09,pass
+Available stock data product,1,4h,1h,5min,warm-standby,Key services and escrowed lakehouse keys,2028-10-19,pass
+Lakehouse Finance tables,2,72h,24h,4h,backup-restore,Key services and escrowed lakehouse keys;Backup catalog and backup accounts,2028-11-09,pass
+Store planning documents (acquired chain),2,72h,24h,4h,backup-restore,Backup catalog and backup accounts,2028-11-16,pass
+Supplier contracts (acquired chain),2,72h,24h,4h,backup-restore,Backup catalog and backup accounts,2028-11-16,pass
+Lakehouse Commerce and Supply Chain tables,3,7d,72h,24h,backup-restore,Key services and escrowed lakehouse keys;Backup catalog and backup accounts,2028-11-09,pass
+Scanned delivery notes (acquired chain),3,7d,72h,24h,backup-restore,Backup catalog and backup accounts,2028-11-16,pass
+Department shares (acquired chain),3,7d,72h,24h,backup-restore,Backup catalog and backup accounts,2028-11-16,partial

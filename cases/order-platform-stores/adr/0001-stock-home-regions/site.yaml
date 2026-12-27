@@ -1,0 +1,6 @@
+summary: "Why stock reservations moved to distributed SQL with a home region per store and warehouse, and the guarantee that had to be restated after the first regional isolation."
+section: "10.6, 10.3, 10.5"
+shows:
+  - "Three multi-region designs judged by what each does when a region is lost and when it returns"
+  - "A guarantee stated per data set and read path, with a staleness bound"
+  - "A note added after the first real isolation, with the decision itself left as accepted"

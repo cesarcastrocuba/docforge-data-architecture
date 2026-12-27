@@ -1,0 +1,6 @@
+summary: "Where the vectors of visual product search and of the procedures library live, decided on filters more than on vectors, with an addendum on the superseded procedure that recall could not see."
+section: "9.2, 9.4, 9.5, 9.6"
+shows:
+  - "Two workloads compared on what they filter by"
+  - "A recommendation that writes down when it stops holding: 50 million vectors or 500 queries a second"
+  - "Recall against exact search, and why it said nothing about validity"

@@ -1,0 +1,6 @@
+summary: "A forgotten group gave all staff read access to about 230 HR drafts; nobody browsed that drive until the assistant's index made them findable in seconds."
+section: "21.3, 21.6"
+shows:
+  - "An incident in which every component, permissions included, worked as designed"
+  - "A start time set at exposure through the index, not at the original mistake"
+  - "Actions that check what the broadest groups can read before an index opens"

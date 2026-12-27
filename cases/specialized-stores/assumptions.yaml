@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: specialized-stores
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, 220 stores (180 own, 40 of the acquired Vantmoor chain), a web shop and an app; the platform team runs one open-source relational engine with extensions, one key-value cache, one search engine and one streaming platform; a new engine needs a decision record and an owner on the platform team"
+    used_in: [case, tech-eval, adr]
+    why: "The handbook leaves the retailer and its platform rules unnamed in these sections."
+    status: proposed
+  - id: calendar
+    value: "weights agreed 18 August 2027; trial 23 August to 3 September 2027; evaluation 1.0 on 17 September 2027; graph live 1 February 2028; charger recommendation found early October 2028; edge split 16 October, shape check 20 October, review of 1,700 edges by 3 November, glossary 10 November 2028; load test 4 to 8 December 2027; decision record 12 January 2028; readings live 3 April 2028; incident Saturday 12 August 2028; postmortem 1 September 2028"
+    used_in: [case, tech-eval, adr, postmortem]
+    why: "The handbook gives eight months after launch, three weeks, three months and August, not dates."
+    status: proposed
+  - id: trial
+    value: "power tools category, about 300,000 edges; 99th percentile latencies per design in the trial table; latency limits of 50, 100 and 200 ms; scores and weights; returns target of about 25 % fewer"
+    used_in: [tech-eval, case]
+    why: "The handbook says a two-week trial was run and gives production latencies, not trial results or scores."
+    status: proposed
+  - id: ledger-and-load
+    value: "each daily digest timestamped by an external service and kept in a write-once bucket outside the platform team's control; second load test on 6 March 2028 with two clients at 52 million readings a day; rollout threshold of 40 million"
+    used_in: [adr]
+    why: "The handbook says digests must leave the operator's control and gives production results, not the digest's location or a second test."
+    status: proposed
+  - id: incident-details
+    value: "router restart by the store's network provider at 14:05; cabinet 14 of 22; compressor stopped at 14:20; threshold 5 degrees; connection back after 62 minutes; the alarm rule fires on a crossing of the threshold; found at 15:40, goods removed 16:05; compressor replaced 14 August; 37 disconnections longer than five minutes since April"
+    used_in: [postmortem, adr]
+    why: "The handbook gives the loss, the rise over 50 minutes, the hour of buffering and the fixes, not these details."
+    status: proposed

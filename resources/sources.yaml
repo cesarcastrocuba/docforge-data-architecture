@@ -1,3 +1,275 @@
 # Sources the example documents cite with [@id]. One registry for the repository,
 # with ids prefixed by case.
-sources: []
+sources:
+  - id: ops-handbook-3-1
+    title: "Data Architecture Handbook, Section 3.1: Access Patterns First"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch03-choosing-data-stores.qmd"
+  - id: ops-handbook-3-3
+    title: "Data Architecture Handbook, Section 3.3: Polyglot Persistence and Its Cost"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch03-choosing-data-stores.qmd"
+  - id: ops-handbook-3-5
+    title: "Data Architecture Handbook, Section 3.5: A Decision Method"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch03-choosing-data-stores.qmd"
+  - id: ops-handbook-3-6
+    title: "Data Architecture Handbook, Section 3.6: Worked Example — Choosing Stores for the New Order Platform"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch03-choosing-data-stores.qmd"
+  - id: ops-handbook-5-6
+    title: "Data Architecture Handbook, Section 5.6: Worked Example — Scaling the Order Database"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch05-relational-and-distributed-sql-databases.qmd"
+  - id: ops-handbook-6-5
+    title: "Data Architecture Handbook, Section 6.5: Tunable Consistency"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch06-key-value-document-and-wide-column-stores.qmd"
+  - id: ops-handbook-6-6
+    title: "Data Architecture Handbook, Section 6.6: Worked Example — A Shopping Basket in Three Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch06-key-value-document-and-wide-column-stores.qmd"
+  - id: ops-handbook-10-3
+    title: "Data Architecture Handbook, Section 10.3: Consistency Models and Consensus"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch10-distributed-data-systems.qmd"
+  - id: ops-handbook-10-4
+    title: "Data Architecture Handbook, Section 10.4: Distributed Transactions and Sagas"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch10-distributed-data-systems.qmd"
+  - id: ops-handbook-10-6
+    title: "Data Architecture Handbook, Section 10.6: Worked Example — Stock across Two Regions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch10-distributed-data-systems.qmd"
+  - id: ops-assumptions
+    title: "Four stores and two regions for the order platform: illustrative assumptions (cases/order-platform-stores/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: olh-handbook-11-6
+    title: "Data Architecture Handbook, Section 11.6: Worked Example — Retiring the On-Premises Warehouse"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch11-data-warehouses.qmd"
+  - id: olh-handbook-12-6
+    title: "Data Architecture Handbook, Section 12.6: Worked Example — Draining a Swamp"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch12-data-lakes-and-the-hadoop-ecosystem.qmd"
+  - id: olh-handbook-13-6
+    title: "Data Architecture Handbook, Section 13.6: Worked Example — One Lakehouse for Three Divisions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch13-lakehouse-open-table-formats.qmd"
+  - id: olh-assumptions
+    title: "One lakehouse instead of three platforms: illustrative assumptions (cases/one-lakehouse/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: dp-handbook-15-1
+    title: "Data Architecture Handbook, Section 15.1: Data Mesh Architecture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd"
+  - id: dp-handbook-15-3
+    title: "Data Architecture Handbook, Section 15.3: Data Product Architecture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd"
+  - id: dp-handbook-15-4
+    title: "Data Architecture Handbook, Section 15.4: The Self-Serve Data Platform"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd"
+  - id: dp-handbook-15-5
+    title: "Data Architecture Handbook, Section 15.5: Sharing and Data Spaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd"
+  - id: dp-handbook-15-6
+    title: "Data Architecture Handbook, Section 15.6: Worked Example — The First Twelve Data Products"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd"
+  - id: dp-handbook-22-4
+    title: "Data Architecture Handbook, Section 22.4: Service Levels for Data"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch22-data-operations-observability.qmd"
+  - id: dp-handbook-22-6
+    title: "Data Architecture Handbook, Section 22.6: Worked Example — A Silent Late Feed"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch22-data-operations-observability.qmd"
+  - id: dp-assumptions
+    title: "Twelve data products and a feed that went quiet: illustrative assumptions (cases/data-products/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: dp-de-handbook-15-6
+    title: "Data Engineering Handbook, Section 15.6: Worked Example — Metrics that Agree"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering"
+  - id: dp-odcs
+    title: "Open Data Contract Standard (ODCS)"
+    publisher: "Bitol project, LF AI & Data Foundation"
+    date: "2025"
+    url: "https://bitol-io.github.io/open-data-contract-standard/"
+  - id: sps-handbook-7-1
+    title: "Data Architecture Handbook, Section 7.1: Property Graphs and RDF"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch07-graph-object-and-multi-model-databases.qmd"
+  - id: sps-handbook-7-2
+    title: "Data Architecture Handbook, Section 7.2: Graph Queries and Use Cases"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch07-graph-object-and-multi-model-databases.qmd"
+  - id: sps-handbook-7-5
+    title: "Data Architecture Handbook, Section 7.5: When a Graph Is Worth It"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch07-graph-object-and-multi-model-databases.qmd"
+  - id: sps-handbook-7-6
+    title: "Data Architecture Handbook, Section 7.6: Worked Example — Product Compatibility as a Graph"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch07-graph-object-and-multi-model-databases.qmd"
+  - id: sps-handbook-8-1
+    title: "Data Architecture Handbook, Section 8.1: Time-Series Databases"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch08-time-series-search-ledger-and-in-memory-stores.qmd"
+  - id: sps-handbook-8-3
+    title: "Data Architecture Handbook, Section 8.3: Ledger and Immutable Databases"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch08-time-series-search-ledger-and-in-memory-stores.qmd"
+  - id: sps-handbook-8-6
+    title: "Data Architecture Handbook, Section 8.6: Worked Example — Sensor Data from Four Thousand Fridges"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch08-time-series-search-ledger-and-in-memory-stores.qmd"
+  - id: sps-assumptions
+    title: "A product graph and four thousand fridges: illustrative assumptions (cases/specialized-stores/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: kr-handbook-17-3
+    title: "Data Architecture Handbook, Section 17.3: Customer-Managed Keys and Hardware Security Modules"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch17-encryption-key-management-data.qmd"
+  - id: kr-handbook-17-5
+    title: "Data Architecture Handbook, Section 17.5: Crypto-Shredding and Key Rotation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch17-encryption-key-management-data.qmd"
+  - id: kr-handbook-17-6
+    title: "Data Architecture Handbook, Section 17.6: Worked Example — Keys for the Lakehouse"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch17-encryption-key-management-data.qmd"
+  - id: kr-handbook-18-1
+    title: "Data Architecture Handbook, Section 18.1: Recovery Objectives and Data Classes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch18-backup-restore-disaster-recovery.qmd"
+  - id: kr-handbook-18-3
+    title: "Data Architecture Handbook, Section 18.3: Immutable Backups and Ransomware"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch18-backup-restore-disaster-recovery.qmd"
+  - id: kr-handbook-18-6
+    title: "Data Architecture Handbook, Section 18.6: Worked Example — Recovering from Encrypted Storage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch18-backup-restore-disaster-recovery.qmd"
+  - id: kr-assumptions
+    title: "Keys for the lakehouse and a Monday of ransomware: illustrative assumptions (cases/lakehouse-keys-ransomware/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: pix-handbook-9-2
+    title: "Data Architecture Handbook, Section 9.2: Index Algorithms"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch09-vector-databases-and-indexes.qmd"
+  - id: pix-handbook-9-4
+    title: "Data Architecture Handbook, Section 9.4: Hybrid Search and Filters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch09-vector-databases-and-indexes.qmd"
+  - id: pix-handbook-9-5
+    title: "Data Architecture Handbook, Section 9.5: Vector Indexes at Scale"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch09-vector-databases-and-indexes.qmd"
+  - id: pix-handbook-9-6
+    title: "Data Architecture Handbook, Section 9.6: Worked Example — Choosing a Vector Store"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch09-vector-databases-and-indexes.qmd"
+  - id: pix-handbook-21-1
+    title: "Data Architecture Handbook, Section 21.1: Indexers over Object and File Storage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch21-retrieval-over-enterprise-storage.qmd"
+  - id: pix-handbook-21-3
+    title: "Data Architecture Handbook, Section 21.3: Permission-Aware Retrieval"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch21-retrieval-over-enterprise-storage.qmd"
+  - id: pix-handbook-21-6
+    title: "Data Architecture Handbook, Section 21.6: Worked Example — Indexing the Procedures Library for an Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch21-retrieval-over-enterprise-storage.qmd"
+  - id: pix-assumptions
+    title: "Thirty-eight thousand procedures for the store assistant: illustrative assumptions (cases/procedures-index/assumptions.yaml)"
+    publisher: "DocForge data architecture examples"
+    date: "2026-12-27"
+  - id: sps-gql
+    title: "ISO/IEC 39075:2024 Information technology — Database languages — GQL"
+    publisher: "ISO/IEC JTC 1/SC 32"
+    date: "2024"
+  - id: sps-sqlpgq
+    title: "ISO/IEC 9075-16:2023 Information technology — Database languages SQL — Part 16: Property Graph Queries (SQL/PGQ)"
+    publisher: "ISO/IEC JTC 1/SC 32"
+    date: "2023"
+  - id: sps-eu-852-2004
+    title: "Regulation (EC) No 852/2004 of the European Parliament and of the Council on the hygiene of foodstuffs, Article 5 (HACCP)"
+    publisher: "European Union"
+    date: "2004"
+    url: "https://eur-lex.europa.eu/eli/reg/2004/852/oj"
+  - id: kr-nist-800-57
+    title: "NIST SP 800-57 Part 1 Rev. 5, Recommendation for Key Management: Part 1 – General"
+    publisher: "National Institute of Standards and Technology"
+    date: "2020"
+    url: "https://doi.org/10.6028/NIST.SP.800-57pt1r5"
+  - id: olh-gdpr-12
+    title: "Regulation (EU) 2016/679 (GDPR), Article 12(3): one month to act on a data subject's request"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: kr-gdpr-17
+    title: "Regulation (EU) 2016/679 (GDPR), Article 17: Right to erasure"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: kr-gdpr-33
+    title: "Regulation (EU) 2016/679 (GDPR), Articles 33 and 34: Notification of a personal data breach"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: ops-handbook-18-6
+    title: "Data Architecture Handbook, Section 18.6: Worked Example — Recovering from Encrypted Storage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch18-backup-restore-disaster-recovery.qmd"

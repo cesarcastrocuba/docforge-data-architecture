@@ -1,0 +1,6 @@
+summary: "Where readings of 4,000 cabinets are stored, at which resolution and for how long, and why alarms are computed from the stream, with a note on the alarm that did not fire."
+section: "8.1, 8.3, 8.6"
+shows:
+  - "Retention stated per resolution: raw for 30 days, aggregates for two years, digests for inspectors"
+  - "A load test at three times the expected rate behind the choice of an extension over a new engine"
+  - "A note that separates the decision that held from the design that failed"

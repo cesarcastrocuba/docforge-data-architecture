@@ -1,0 +1,6 @@
+summary: "What every data product of the four domains is made of and what the platform enforces, in three versions: the design, the fix for a source that went quiet and the fix for two meanings of net sales."
+section: "15.6, 22.6"
+shows:
+  - "Building blocks generated from a CSV file, with the version that added each"
+  - "A contract in five sections and the measure it once got wrong"
+  - "Conformance criteria that the platform checks, not only the reviewer"

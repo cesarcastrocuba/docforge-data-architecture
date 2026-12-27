@@ -1,0 +1,7 @@
+criterion,group,weight,One relational engine for all,Supported engines per workload,Distributed SQL plus search
+Fit to the access patterns,Functional Suitability,25,2,5,4
+Latency at peak,Performance Efficiency,15,1,5,1
+Recoverability (RPO and RTO),Reliability,20,4,3,4
+Operational effort and skills,Maintainability,20,5,4,1
+Cost over three years,Cost,10,4,4,2
+Exit and licence,Portability,10,5,4,2

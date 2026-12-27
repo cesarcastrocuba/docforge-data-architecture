@@ -1,0 +1,6 @@
+summary: "A cabinet of seafood warmed from 2 to 9 degrees while the gateway was offline; the readings arrived late, and the alarm, which watched crossings, never fired."
+section: "8.6"
+shows:
+  - "A failure in which the store held every reading and the alarm saw none"
+  - "Late data that is right for history and wrong for alarms"
+  - "Actions that detect the absence of data, not only bad values"

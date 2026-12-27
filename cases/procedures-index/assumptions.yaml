@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: procedures-index
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group; the store assistant of the AI systems architecture cases answers from twelve topics since 2026; employees sign in on shared store devices with their own staff account, so retrieval can filter by their groups"
+    used_in: [case, data-architecture]
+    why: "The handbook gives the library and the permissions as in the drives; the published AI systems architecture cases describe shared devices without personal accounts in 2026."
+    status: proposed
+  - id: calendar
+    value: "weights agreed 3 November 2027; proof 8 to 19 November 2027; evaluation 1.0 on 26 November 2027; data architecture 1.0 on 26 January 2028; first full run 22 January 2028; pilot in 24 stores from 7 February to 30 April 2028; first answer citing a draft 16 February; incident 22 March 2028; postmortem and data architecture 1.1 on 7 April 2028; whole library 1 June 2028; procedure replaced 22 August, reported 5 September 2028; evaluation 1.1 and data architecture 1.2 on 15 September 2028; the temporary group added 14 September 2027"
+    used_in: [case, tech-eval, data-architecture, postmortem]
+    why: "The handbook gives three months, six weeks and two weeks, not dates; the pilot dates follow the data governance cases."
+    status: proposed
+  - id: targets-and-scores
+    value: "recall of at least 0.95 at 10; latency limits of 50 ms for products and 150 ms for procedures; criteria, weights and scores; the search engine's recall of 0.96 for products and a stock copy refreshed every minute; the dedicated database assessed from documentation and a one-day test"
+    used_in: [tech-eval, case]
+    why: "The handbook gives the proof's results for the chosen design and the limits for a dedicated store, not the other designs' figures."
+    status: proposed
+  - id: incident-details
+    value: "17 answers citing drafts in 9 of the 24 pilot stores; two redacted documents in the HR drive; 50 minutes from report to removal; HR's announcement on 27 March; volumes in September 2028; an alert on new groups granting all staff with the owner's confirmation before sync"
+    used_in: [postmortem, data-architecture]
+    why: "The handbook gives the group, the 230 drafts, the hour and the five minutes, and the fixes, not these details."
+    status: proposed

@@ -1,0 +1,5 @@
+- {id: CSF-1, name: Strategic fit and business needs, description: "One platform and one copy for the three divisions, serving SQL, Spark and streaming, off both old platforms before their support ends"}
+- {id: CSF-2, name: Potential value for money, description: Highest net present value over six years against keeping the three platforms}
+- {id: CSF-3, name: Supplier capacity and capability, description: The platform team of fourteen with partner help can deliver it in about fourteen months}
+- {id: CSF-4, name: Potential affordability, description: Running cost within the data platform budget from the second year; one-off cost within the envelope the executive committee set}
+- {id: CSF-5, name: Potential achievability and control, description: "Monthly close never stops; personal data in old folders can be found and erased; low cost of leaving the platform later"}
