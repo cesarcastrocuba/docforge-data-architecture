@@ -86,7 +86,7 @@ orientation: landscape
 contrast: aa
 boundaries:
   - {id: product, label: "Data product (domain team)", contains: [pipe, port, contract]}
-  - {id: platform, label: "Self-serve platform", contains: [catalog, gate, monitors]}
+  - {id: platform, label: "Self-serve platform", contains: [catalog, gate, monitors, semantic]}
 elements:
   - {id: sources, kind: system, external: true, label: "Source systems", description: "Change feeds, hourly files, other products", at: [0, 0]}
   - {id: pipe, kind: container, label: "Product pipeline", technology: "Golden path", description: "Builds and tests the product", at: [0, 1]}
@@ -96,6 +96,7 @@ elements:
   - {id: gate, kind: container, label: "Publication gate", technology: "Platform CI", description: "Metrics, policies, schema", at: [2, 0]}
   - {id: catalog, kind: container, label: "Catalog", technology: "Shared catalog", description: "Owner, consumers, health", at: [2, 1]}
   - {id: monitors, kind: container, label: "Monitors", technology: "Platform observability", description: "Per port and per source", at: [2, 2]}
+  - {id: semantic, kind: container, label: "Semantic layer", technology: "Shared metrics", description: "One definition per shared measure", at: [2, 3]}
 relations:
   - {from: sources, to: pipe, label: "Input ports", technology: "Feeds, files"}
   - {from: pipe, to: port, label: "Writes", technology: "Tables"}
@@ -103,6 +104,10 @@ relations:
   - {from: contract, to: gate, label: "Checked", technology: "CI"}
   - {from: contract, to: catalog, label: "Describes", technology: "Metadata"}
   - {from: monitors, to: catalog, label: "Health", technology: "Metrics"}
+  - {from: gate, to: catalog, label: "Publishes", technology: "Registration"}
+  - {from: monitors, to: port, label: "Freshness, volume", technology: "Checks"}
+  - {from: semantic, to: consumers, label: "Shared measures", technology: "SQL"}
+  - {from: port, to: semantic, label: "Reconciled", technology: "Tests"}
 ```
 
 ## The contract {#sec-contract}

@@ -61,6 +61,12 @@ This review names roles and never people.
 
 : Plan against actual [@kr-handbook-18-6] {#tbl-impact}
 
+## Exfiltration and notification {#sec-exfiltration}
+
+The security incident team's forensic review, reported separately, found no sign that data left the network: the head-office firewall and proxy logs showed no outbound transfer above the daily baseline in the 14 days before the attack, and the tool recovered from one server encrypted files but carried no upload component. The review cannot prove a negative, and says so.
+
+The department shares held personal data of about 300 head-office employees: contracts, absence records and payroll queries. Their encryption made that data unavailable for about two days, a personal data breach of availability. On Wednesday 20 September 2028, within the 72 hours, the general counsel decided on the advice of the data protection officer that the breach was unlikely to result in a risk to the employees: no sign of exfiltration, a full restore from clean copies, and about 14 hours of changes to re-enter. The breach was recorded in the breach register with the facts, the effects and the reasons, and the authority was not notified; the employees were informed by the head of the acquired chain's HR. The decision is reopened if forensic evidence of exfiltration appears. The extortion was reported to the police the same day [@kr-gdpr-33] [@kr-assumptions].
+
 The incident took about 2,000 hours of work across the incident team, the platform team and the acquired chain's IT staff [@kr-handbook-18-6]. No store closed; store planning documents were missing for about a day, because each department's data was opened only after its scan.
 
 # Contributing Factors {#sec-contributing_factors}

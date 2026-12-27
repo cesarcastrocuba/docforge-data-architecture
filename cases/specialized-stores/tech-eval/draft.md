@@ -102,22 +102,24 @@ The relational table passes the constraint for one hop and fails the questions t
 
 # Scoring Matrix {#sec-scoring_matrix}
 
+Latency is scored in proportion to the trial results: 5 for every limit met with room, 2 for the extension, which meets the gate and misses the two deeper limits, and 1 for the relational table, about seven times slower than the extension on spare parts and five times slower on battery platforms [@sps-assumptions].
+
 <!-- tech-eval-matrix -->
 
 # Sensitivity Analysis {#sec-sensitivity_analysis}
 
 | Weight set | Relational table | Graph extension | Graph database |
 | :--- | :--- | :--- | :--- |
-| Agreed | 3.25 | 3.45 | **3.75** |
-| Questions first (35/20/15/10/10/10) | 2.80 | 3.25 | **4.05** |
-| Equal weights | 3.50 | 3.50 | **3.67** |
-| Exit first (20/10/20/15/10/25) | 3.50 | 3.60 | **3.65** |
-| Cost first (20/10/20/15/25/10) | **3.65** | 3.60 | 3.50 |
-| Operations first (15/10/35/15/10/15) | **3.80** | 3.65 | 3.30 |
+| Agreed | 3.10 | 3.45 | **3.75** |
+| Questions first (35/20/15/10/10/10) | 2.60 | 3.25 | **4.05** |
+| Equal weights | 3.33 | 3.50 | **3.67** |
+| Exit first (20/10/20/15/10/25) | 3.40 | 3.60 | **3.65** |
+| Cost first (20/10/20/15/25/10) | 3.55 | **3.60** | 3.50 |
+| Operations first (15/10/35/15/10/15) | **3.70** | 3.65 | 3.30 |
 
 : Weighted scores under six weight sets {#tbl-sensitivity}
 
-The graph database wins four of six weight sets. It loses whenever operations or cost weigh most, and in those sets the relational table wins, not the extension. That table fails the deeper questions by a factor of twenty, so a recommendation for it would answer a cheaper question than the one asked. The choice is between the extension and the graph database, and it turns on depth.
+The graph database wins four of six weight sets. It loses when cost weighs most, to the extension by 0.10, and when operations weigh most, to the relational table by 0.40. That table fails the deeper questions by a factor of twenty, so a recommendation for it would answer a cheaper question than the one asked. The extension passes the gate but misses both deeper limits, by about two and a half times on spare parts and four and a half times on battery platforms, and cannot run the whole-graph question at all. The choice turns on whether the deeper questions matter; the returns they cause say they do.
 
 # Recommendation {#sec-recommendation}
 

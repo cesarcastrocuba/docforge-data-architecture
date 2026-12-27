@@ -19,6 +19,11 @@ assumptions:
     used_in: [tech-eval, case]
     why: "The handbook says a two-week trial was run and gives production latencies, not trial results or scores."
     status: proposed
+  - id: ledger-and-load
+    value: "each daily digest timestamped by an external service and kept in a write-once bucket outside the platform team's control; second load test on 6 March 2028 with two clients at 52 million readings a day; rollout threshold of 40 million"
+    used_in: [adr]
+    why: "The handbook says digests must leave the operator's control and gives production results, not the digest's location or a second test."
+    status: proposed
   - id: incident-details
     value: "router restart by the store's network provider at 14:05; cabinet 14 of 22; compressor stopped at 14:20; threshold 5 degrees; connection back after 62 minutes; the alarm rule fires on a crossing of the threshold; found at 15:40, goods removed 16:05; compressor replaced 14 August; 37 disconnections longer than five minutes since April"
     used_in: [postmortem, adr]

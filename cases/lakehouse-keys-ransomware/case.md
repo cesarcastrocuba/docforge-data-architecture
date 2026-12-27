@@ -36,7 +36,8 @@ and the file servers from a Monday in September 2028 to the plan that took both 
 - **Ransomware at peers.** The risk committee asked for the readiness of recovery after a competitor's
   attack *(assumed)*.
 - **Accounts that outlived their domain.** The acquired chain's directory was switched off in 2026, as
-  the security architecture cases record. Its file servers kept a local administrator account from that
+  the security architecture cases record; here the case departs from the handbook, whose domain is retired
+  after the attack. Its file servers kept a local administrator account from that
   domain, used by the acquired chain's IT for their upkeep *(handbook 18.6; the account is assumed)*.
 
 ## 3. Current state

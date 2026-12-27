@@ -35,7 +35,7 @@ questions in February 2028 to the rule for shared measures added in May 2029.
 
 | Area | February 2028 |
 | --- | --- |
-| Platform | One lakehouse, about 2,400 tables, one catalog *(handbook 15.6)* |
+| Platform | One lakehouse, live since January 2028, with one catalog; the three divisions move onto it until August 2028, about 2,400 tables in all *(handbook 15.6)* |
 | Data products | One: available stock *(handbook 15.6)* |
 | Ownership | Domains own their systems; nobody owns a data set for others *(assumed)* |
 | Quality monitoring | Pipeline failures, and row counts on whole tables *(handbook 22.6)* |

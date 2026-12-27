@@ -20,12 +20,12 @@ assumptions:
     why: "The handbook gives the warehouse licence, the cluster's workload cost before and after, and the 45% lower running cost, not an appraisal."
     status: proposed
   - id: usage-windows
-    value: "the warehouse's query log keeps six months; the analysis on 8 November 2027 over 1 May to 31 October 2027; the acquired chain's provider keeps a year of query history; the annual VAT reconciliation for one country runs in late January for the previous year; it ran on 25 January 2027 and 24 January 2028; notices on 15 November 2027 and 17 January 2028; the authority's request for the third quarter in December"
+    value: "the warehouse's query log keeps six months; the analysis on 8 November 2027 over 1 May to 31 October 2027; the acquired chain's provider keeps a year of query history; the annual VAT reconciliation for one country runs in early January for the previous year; it ran on 11 January 2027 and 10 January 2028; notices on 15 November 2027 and 17 January 2028; the authority's request in December for the 2027 reconciliation"
     used_in: [migration-plan, postmortem, case]
     why: "The handbook gives an annual report last run eleven months before the request; the dates are the case's."
     status: proposed
   - id: incident-details
-    value: "37 more stored procedures used by no migrated report; temporary server about 3,000 euros; equal to the cent for 2026 and 2027; backups kept 90 days in version 1.0; compute at about 85,000 euros a month in November 2028 and above the business case since April 2028; the bill of about 1.1 million euros in January 2029 against the estimate of 700,000"
+    value: "37 more stored procedures used by no migrated report; temporary server about 3,000 euros; equal to the cent for 2026 and 2027; backups kept 90 days in version 1.0; compute at about 85,000 euros a month in November 2028 and above the business case since April 2028; about 72,000 in May and 76,000 in June 2028; the committee of 12 July 2028 and its decision to wait; the bill of about 1.1 million euros in January 2029 against the estimate of 700,000"
     used_in: [postmortem, migration-plan, case]
     why: "The handbook gives the failure and its fixes, and the compute bill a year after go-live, not these details."
     status: proposed

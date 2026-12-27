@@ -126,8 +126,8 @@ illustrative; `assumptions.yaml` lists them.
 
 ## What happened
 
-- **A door without a log.** Three weeks into the cluster's read-only period, the pricing team's weekly
-  competitor analysis failed. A spreadsheet macro read the files over a network share on the gateway
+- **A door without a log.** One week into the cluster's read-only period, the pricing team's weekly
+  competitor analysis failed; the data set was still on the cluster. A spreadsheet macro read the files over a network share on the gateway
   node; the reads were logged under the gateway's service account, which the usage analysis had
   filtered out as system traffic *(handbook 12.6)*.
 - **A table of 1.8 million files.** Four months after go-live, the stock dashboards slowed from three

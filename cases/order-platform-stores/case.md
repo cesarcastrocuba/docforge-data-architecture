@@ -62,7 +62,7 @@ run well, and what each derived copy may get wrong, for how long.
 | Keep baskets fast | Basket reads and writes at peak, 99th percentile | 12,000 a second, under 10 ms *(handbook 3.6)* |
 | Find orders | Order search at peak, 99th percentile; lag behind the order database | 200 a second under 300 ms; at most 30 s *(handbook 3.6)* |
 | Keep stock correct | Reservations per product and location; staleness of product page stock | Correct; under 60 s *(handbook 10.6)* |
-| Survive a region | Online sales during a regional failure | Continue; failover under 5 minutes *(handbook 10.6)* |
+| Survive a region | Online sales during a regional failure of the stock service | Continue; failover under 5 minutes *(handbook 10.6)*. The order database's regional RTO of 1 hour is an accepted risk *(handbook 18.6)* |
 | Stay within the platform | New engine families introduced | None without a decision record *(handbook 3.3)* |
 
 ## 6. Scope

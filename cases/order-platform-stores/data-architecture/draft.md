@@ -102,7 +102,8 @@ Every copy outside the order database and the stock tables is derived, and each 
 | Order search | Order events | Indexing job | 30 s, priority lane | Full reindex from the database, about 6 hours [@ops-assumptions] |
 | Basket change events | Basket service | Basket service | 60 s | None needed: analytics accepts gaps of one second |
 | Read replicas of orders | Order database | Database replication | 10 s alert; see the read paths | Recreated from a snapshot |
-| Stock on product pages | Stock tables | Distributed SQL replication | 60 s | Recreated by the engine |
+| Stock on product pages | Available stock data product's stream | Stream job, in both regions | 60 s | Recomputed from on-hand stock and open reservations |
+| Tills' offline buffer | Store sales while a store is cut off | Tills | Unbounded while isolated; safety stock of two units | Reconciliation marker when the store reconnects |
 
 : The register of copies [@ops-handbook-3-6] [@ops-handbook-5-6] [@ops-handbook-10-6] [@ops-assumptions] {#tbl-copies}
 
@@ -152,7 +153,7 @@ Version 1 stated one guarantee per store. Black Friday 2027 showed that a screen
 | "My orders" otherwise; order history | Read replica | At most 10 s behind, alert at 10 s | 2 December 2027 |
 | Customer service by order number | Primary | Linearizable | Go-live |
 | Customer service by name or postcode | Search index | At most 30 s behind, alert at two minutes | December 2026 |
-| Stock on product pages | Local replica | At most 60 s stale | August 2027 |
+| Stock on product pages | Available stock data product, in the reader's region | At most 60 s stale | August 2027 |
 
 : Guarantees per read path [@ops-handbook-5-6] [@ops-handbook-10-3] [@ops-assumptions] {#tbl-read-paths}
 
@@ -192,16 +193,19 @@ Baskets expire 30 days after the last activity, with persistence on and no evict
 
 | Store | Recovery tier | RPO | RTO | How |
 | :--- | :--- | :--- | :--- | :--- |
-| Order database | 1 | 5 minutes | 1 hour by failover; 4 hours by point-in-time restore | Synchronous standby in a second zone, replica in the other region, continuous log archive |
+| Order database, loss of a zone | 1 | Zero | About 1 minute, automatic | Synchronous standby in a second zone |
+| Order database, loss of the region | 1 | 5 minutes | 1 hour by failover; 4 hours by point-in-time restore after corruption | Asynchronous replica in the other region, continuous log archive |
 | Stock tables | 1 | Zero, majority writes across two regions and a witness | Seconds, automatic | Consensus replicas with a witness in a third region |
 | Baskets | 3 | 1 second | 10 minutes | Append-only persistence, replicas in two zones |
 | Order search | 3 | Rebuilt | About 6 hours | Reindex from the order database |
 
 : Recovery per store; tiers proposed by the platform team [@ops-handbook-6-6] [@ops-handbook-10-6] [@ops-assumptions] {#tbl-recovery}
 
+The five-minute objective for online sales in @sec-stock is the stock service's, and the stock tables meet it. The order database does not: losing its whole region stops new orders for up to an hour, with up to five minutes of orders to recover from the payment provider's records. The head of digital commerce accepted that risk in writing on 2 December 2027, against the cost of synchronous writes across regions on every order; it is reviewed before each Black Friday [@ops-handbook-18-6] [@ops-assumptions].
+
 ## Stock when a region is cut off {#sec-stock}
 
-On Black Friday 2027 region B was isolated for **11 minutes**; leadership for its locations moved to the majority in about ten seconds and online sales continued. After the network returned, **187 online orders** were confirmed for items that offline tills in region B had already sold [@ops-handbook-10-6]. The register of copies had no row for the tills' buffer, because nobody had seen it as a copy. It is one: a copy of stock changes, held in the store, with an unbounded lag while the store is cut off.
+On Black Friday 2027 region B was isolated for **11 minutes**; leadership for its locations moved to the majority in about ten seconds and online sales continued. After the network returned, **187 online orders** were confirmed for items that offline tills in region B had already sold [@ops-handbook-10-6]. Version 1 of the register of copies had no row for the tills' buffer, because nobody had seen it as a copy. It is one: a copy of stock changes, held in the store, with an unbounded lag while the store is cut off. @tbl-copies now lists it.
 
 While a location that sells offline is cut off, it is **uncertain**. Online reservations for it keep a safety stock of two units per product. The tills send a reconciliation marker when they reconnect; the location returns to normal and the safety stock is lifted [@ops-handbook-10-6].
 

@@ -49,7 +49,7 @@ We listed **18 access patterns** with their query shape, frequency, peak and lat
 
 | Group | Patterns | Shape | Peak | Target, 99th percentile |
 | :--- | ---: | :--- | ---: | :--- |
-| Place and change orders | 5 | Transaction over order, lines, payment and a stock reservation | 3,100 a second, reads included | Under 80 ms |
+| Place and change orders | 5 | Transaction over order, lines and payment, after a stock reservation call | 3,100 a second, reads included | Under 80 ms for the order transaction |
 | Read and update baskets | 4 | Read and write by key; expiry after 30 days | 12,000 a second | Under 10 ms |
 | Search orders | 5 | Text and filters: name, postcode, date, status | 200 a second | Under 300 ms |
 | Feed analytics, stock and service | 4 | Every change, in order, to several readers | All changes | Under 60 s |
@@ -80,6 +80,10 @@ The weights are those for orders in the platform's method, where consistency and
 | Exit and licence | 10% | Proprietary, single provider | Open licence with managed offers | Open source, several providers |
 
 : Criteria, weights and anchors [@ops-handbook-3-5] [@ops-assumptions] {#tbl-anchors}
+
+Cost over three years counts licences, cloud resources and the people who run the stores, against about 2.4 million euros for the current platform over the same period: about 2.9 million for one relational engine, about 3.0 million for the supported engines per workload and about 4.6 million for distributed SQL plus search. The first two score 4, the third 2 [@ops-assumptions].
+
+The order target of 80 ms covers the order database's part of checkout: the order, its lines and the payment record in one transaction. The stock reservation is a separate call to the stock service, with its own budget of 120 ms at the 99th percentile; checkout as a whole has 250 ms [@ops-assumptions].
 
 # The Proof {#sec-proof}
 
@@ -131,7 +135,7 @@ We recalculated the totals with five other weight sets. The second design leads 
 
 : Totals under six weight sets; weights in the order of the matrix [@ops-assumptions] {#tbl-sensitivity}
 
-The margin is smallest when recovery weighs most, because four stores are four things to restore or rebuild. That is where the design needs care, not more points.
+The margin is smallest, 0.40, when recovery or operations weigh most, because four stores are four things to restore, rebuild and run. That is where the design needs care, not more points.
 
 # Recommendation {#sec-recommendation}
 

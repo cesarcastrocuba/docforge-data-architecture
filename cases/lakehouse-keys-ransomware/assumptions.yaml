@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives the totals, 15, 50 and 38 files a second, and the lessons, not these figures."
     status: proposed
   - id: incident-details
-    value: "three file servers; the account's password unchanged since the directory was switched off; users reported at 10:05; servers disconnected at 10:30; endpoint detection without alerting for servers outside monitoring scope; restore started 15:30 with one stream and 24 streams from 17:10"
-    used_in: [postmortem]
+    value: "three file servers; the account's password unchanged since the directory was switched off; users reported at 10:05; servers disconnected at 10:30; endpoint detection without alerting for servers outside monitoring scope; restore started 15:30 with one stream and 24 streams from 17:10; no outbound transfer above baseline in the 14 days before; about 300 head-office employees in the department shares; the general counsel's decision on 20 September 2028 on the data protection officer's advice, the breach register entry and the police report; four-hourly snapshots of tier-2 Finance tables kept seven days"
+    used_in: [postmortem, bcdr]
     why: "The handbook gives the attack, the options, the outcome and the restore rates, not these details."
     status: proposed

@@ -88,7 +88,7 @@ The decision was tested in a proof in April 2027 [@ops-assumptions].
 type: dataflow
 id: fig-home-regions
 title: "Stock with a home region per location"
-orientation: portrait
+orientation: landscape
 alt: "Stores and warehouses of region A send stock changes to the leader in region A; those of region B to the leader in region B. Each leader writes its locations' reservations to the replicated table, which needs a majority of region A, region B and a witness in a third region. Product pages read available stock, at most 60 seconds stale. Online checkout reserves in the home region of the fulfilling location."
 elements:
   - {id: la, kind: external, label: "Locations, home region A", at: [0, 0]}
@@ -97,7 +97,7 @@ elements:
   - {id: lb, kind: external, label: "Locations, home region B", at: [2, 0]}
   - {id: wb, kind: process, label: "2. Leader, region B", at: [2, 1]}
   - {id: co, kind: external, label: "Online checkout", at: [1, 0]}
-  - {id: pp, kind: process, label: "3. Product page read", at: [1, 2]}
+  - {id: pp, kind: process, label: "3. Product page read", at: [1, 3]}
 relations:
   - {from: la, to: wa, label: "sales, receipts"}
   - {from: wa, to: ta, label: "changes"}

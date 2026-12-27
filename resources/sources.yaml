@@ -258,3 +258,13 @@ sources:
     publisher: "European Union"
     date: "2016"
     url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: kr-gdpr-33
+    title: "Regulation (EU) 2016/679 (GDPR), Articles 33 and 34: Notification of a personal data breach"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: ops-handbook-18-6
+    title: "Data Architecture Handbook, Section 18.6: Worked Example — Recovering from Encrypted Storage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch18-backup-restore-disaster-recovery.qmd"

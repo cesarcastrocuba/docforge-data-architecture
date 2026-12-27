@@ -47,13 +47,13 @@ Three groups need them. Food safety rules require evidence of temperatures. Stor
 
 # Decision Outcome {#sec-outcome}
 
-Chosen option: "Time-series extension in the relational engine", because it met the ingestion and storage targets in a load test at about three times the expected rate, in the engine the platform team already runs and backs up.
+Chosen option: "Time-series extension in the relational engine", because it met every target of the load test but one, and came within 2 % of that one: 34 million readings a day against a peak of 34.5 million, where the test client, not the engine, reached its limit. It runs in the engine the platform team already runs and backs up.
 
 | Data | Resolution | Kept | Purpose |
 | :--- | :--- | :--- | :--- |
 | Raw readings, door openings, defrost cycles | 30 seconds | 30 days | Investigation of a single event |
 | Aggregates per cabinet: minimum, maximum, average | 5 minutes | Two years | Trends, maintenance, inspectors |
-| Daily digest of each store's readings | One per store and day | Two years, in a ledger table | Evidence for inspectors |
+| Daily digest of each store's readings | One per store and day | Two years, in a ledger table; each digest also sent to an external timestamping service | Evidence for inspectors |
 
 : What is stored, at what resolution and for how long [@sps-handbook-8-6] {#tbl-retention}
 
@@ -94,7 +94,7 @@ The load test ran from 4 to 8 December 2027 on a copy of the production engine [
 | Storage for two years | Under 1 TB | About 420 GB projected, with compression and aggregates |
 | Alarm delay after threshold | Under 2 minutes | 40 seconds at the 95th percentile |
 | Cabinet history for a day | Under 1 s | 120 ms |
-| Inspector verification of a day | Without administrator rights | Digest check in minutes |
+| Inspector verification of a day | Without administrator rights, against a digest the operator cannot change | Digest check in minutes, against the timestamped copy |
 
 : Load test results, 4 to 8 December 2027 [@sps-handbook-8-6] [@sps-assumptions] {#tbl-load}
 
@@ -102,16 +102,17 @@ The load test ran from 4 to 8 December 2027 on a copy of the production engine [
 
 - Good, because the extension adds no licence cost; storage and compute are about 2,500 euros a month [@sps-handbook-8-6].
 - Good, because the platform team backs up, patches and monitors the engine already.
-- Good, because a digest in a ledger table lets an inspector check a day without trusting the operator [@sps-handbook-8-3].
+- Good, because each day's digest leaves the operator's control: the ledger table chains the readings, and the digest is timestamped by an external service and kept in a write-once bucket that the platform team cannot alter. An inspector checks a day against that copy without trusting the operator. A digest kept only in the operator's own engine would prove nothing [@sps-handbook-8-3] [@sps-assumptions].
 - Neutral, because the project takes three months for two engineers and one data architect, January to March 2028 [@sps-handbook-8-6] [@sps-assumptions].
-- Bad, because 34 million a day leaves less headroom than a dedicated service; peak defrost cycles come near the extension's limits [@sps-handbook-8-6].
+- Bad, because the load test did not find the engine's limit, and the handbook's experience is that peak defrost cycles come near the extension's limits [@sps-handbook-8-6]. A dedicated service would have more headroom.
 - Bad, because a single reading older than 30 days can no longer be shown, only its five-minute aggregate.
 
 ## Confirmation {#sec-confirmation}
 
 - Ingestion lag and rejected readings are monitored with an alert at 80 % of the tested rate.
 - An alarm test per store each quarter, by warming a test sensor.
-- The digest check is run by the food safety team once a month on a random store and day.
+- The digest check is run by the food safety team once a month on a random store and day, against the timestamped copy.
+- A second load test with two test clients, before the rollout to all stores in March 2028, to find the engine's limit; rollout waits for at least 40 million readings a day.
 
 # Pros and Cons of the Options {#sec-pros-cons}
 
@@ -132,6 +133,6 @@ The load test ran from 4 to 8 December 2027 on a copy of the production engine [
 
 # More Information {#sec-more}
 
-Live from 3 April 2028 in all 220 stores [@sps-assumptions]. Five months of production confirm the load test: ingestion, storage growth, alarm delay and query times all within their targets [@sps-handbook-8-6].
+The second load test, on 6 March 2028 with two clients, reached 52 million readings a day before the engine's ingestion lag passed one minute; the rollout went ahead. Live from 3 April 2028 in all 220 stores [@sps-assumptions]. Five months of production confirm the load test: ingestion, storage growth, alarm delay and query times all within their targets [@sps-handbook-8-6].
 
 **Note of 1 September 2028.** On Saturday, 12 August 2028, a store lost a cabinet of seafood worth about 4,000 euros. The store and its tables recorded the rise from 2 to 9 degrees; the alarm did not fire. The gateway had lost its connection, buffered an hour of readings and sent them late; the stream processor treated them as history [@sps-handbook-8-6]. The storage decision held. The alarm design did not: it watched values and not their absence. The postmortem DATA-2028-19 has the actions. From today, alarms are computed in two places, on the gateway for its own store and in the cloud, and a cabinet that sends nothing for five minutes raises an alarm that reaches the store's duty phone over the mobile network, not the store's panel, which depends on the same connection.

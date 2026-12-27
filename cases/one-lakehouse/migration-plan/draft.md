@@ -32,7 +32,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-05-26"
       author: "Lead data architect"
-      changes: "Maintenance at creation for every streaming table after the stock table reached 1.8 million files; snapshot expiry within the erasure deadline; cluster read-only period from four to six weeks"
+      changes: "Maintenance at creation for every streaming table after the stock table reached 1.8 million files; snapshot expiry within the erasure deadline"
     - version: "1.2.0"
       date: "2028-09-12"
       author: "Lead data architect"
@@ -123,7 +123,7 @@ relations:
 
 : Waves [@olh-handbook-11-6] [@olh-handbook-12-6] [@olh-handbook-13-6] [@olh-assumptions] {#tbl-waves}
 
-All three divisions reported from the lakehouse from the end of August 2028, twelve months after the migration began [@olh-handbook-13-6] [@olh-assumptions]. The warehouse stayed on for two more months, for the parallel closes.
+All three divisions reported from the lakehouse from the end of August 2028, eleven months after the migration began in September 2027 [@olh-handbook-13-6] [@olh-assumptions]. The warehouse stayed on for two more months, for the parallel closes.
 
 # Dependencies {#sec-dependencies}
 
@@ -175,9 +175,9 @@ The cluster was frozen read-only for six weeks and switched off on 30 September 
 
 ## A door without a log {#sec-v12}
 
-Three weeks into the cluster's read-only period, on 8 September 2028, the pricing team's weekly competitor price analysis failed. It read a data set classified as unused, with no reads in 13 months. A partner pushed competitor price files into a cluster folder every week, and a spreadsheet macro read them over a network share mounted from the gateway node. The reads were logged under the gateway's service account, which the usage analysis had filtered out as system traffic, and the partner's weekly writes were not counted as activity either [@olh-handbook-12-6]. The data set came back from the archive within a day, and the partner now delivers to object storage. The team searched for other reads through the gateway and found two more, both in finance.
+One week into the cluster's read-only period, on Friday 25 August 2028, the pricing team's weekly competitor price analysis failed: the freeze had blocked a partner's weekly file push, and no new files arrived. It read a data set classified as unused, with no reads in 13 months. A partner pushed competitor price files into a cluster folder every week, and a spreadsheet macro read them over a network share mounted from the gateway node. The reads were logged under the gateway's service account, which the usage analysis had filtered out as system traffic, and the partner's weekly writes were not counted as activity either [@olh-handbook-12-6]. The data set was still on the read-only cluster. It was copied to object storage within a day, and the partner's delivery was redirected there. The team searched for other reads through the gateway and found two more, both in finance.
 
-Since version 1.2, **all access paths to a platform are listed first,** including gateways, file services and exports, and each path must provide logs attributed to the person or system behind it before usage is judged; a service account counts as activity until someone shows what it serves. Version 1.1 had extended the read-only period from four to six weeks on the lead architect's judgement, without a specific reason [@olh-handbook-12-6]. It became the most useful part of the wave.
+Since version 1.2, **all access paths to a platform are listed first,** including gateways, file services and exports, and each path must provide logs attributed to the person or system behind it before usage is judged; a service account counts as activity until someone shows what it serves. The six weeks of read-only cluster, set in the business case, became the most useful part of the wave: the failure surfaced while the data could still be read, so nothing was lost [@olh-handbook-12-6].
 
 ## A report that ran once a year {#sec-v13}
 
@@ -195,7 +195,7 @@ Five weeks after the warehouse was switched off, the tax department asked for it
 
 : Risks [@olh-handbook-11-6] [@olh-handbook-12-6] [@olh-handbook-13-6] {#tbl-risks}
 
-The monthly compute report has stood above the business case's 700,000 euros a year since April 2028, at about 85,000 euros a month in November [@olh-assumptions]. The sponsor will take the figure to the executive committee with the benefits review in January 2029.
+The monthly compute report has stood above the business case's 700,000 euros a year, about 58,000 a month, since April 2028. The business case's trigger, two months above 70,000 euros, fired in June 2028: about 72,000 in May and 76,000 in June. The sponsor reported to the committee on 12 July 2028; the committee accepted the overrun until the migration ended and asked for a cost plan with the benefits review in January 2029. Waiting was the committee's choice, and its price: by November the bill stood at about 85,000 euros a month [@olh-assumptions].
 
 # Communication {#sec-communication}
 

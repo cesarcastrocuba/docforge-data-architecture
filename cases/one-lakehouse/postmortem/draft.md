@@ -66,10 +66,10 @@ The cost was small because the deadline was not. Had the request come on the las
 
 | Factor | What the plan assumed | What was true |
 | :--- | :--- | :--- |
-| Usage window | Six months shows what is used; the warehouse's query log keeps six months | The report runs once a year, in late January, for the previous year; its last run was eleven months before the request [@olh-handbook-11-6] [@olh-assumptions] |
+| Usage window | Six months shows what is used; the warehouse's query log keeps six months | The report runs once a year, in early January, for the previous year; its last run was eleven months before the request [@olh-handbook-11-6] [@olh-assumptions] |
 | Notices | The owner reads them | The owner had left the company; the notices went to a mailbox nobody read [@olh-handbook-11-6] |
 | Objections | Silence means consent | Silence meant nobody was there |
-| Second chance | The analysis of November 2027 holds until switch-off | The report ran again on the warehouse on 24 January 2028, nine months before switch-off; nobody looked again |
+| Second chance | The analysis of November 2027 holds until switch-off | The report ran again on the warehouse on 10 January 2028, almost ten months before switch-off; nobody looked again |
 | Archive | Data is archived | Logic was not; the procedure existed only in the warehouse and its backups [@olh-handbook-11-6] |
 
 : Factors and the information available [@olh-handbook-11-6] [@olh-assumptions] {#tbl-factors}
@@ -84,7 +84,7 @@ The cost was small because the deadline was not. Had the request come on the las
 
 # Trigger {#sec-trigger}
 
-The tax authority asked in December for the 2027 reconciliation and its working papers, outside the department's usual January run, in a routine check [@olh-assumptions].
+The tax authority asked in December for the 2027 reconciliation and its working papers, outside the department's usual early-January run, in a routine check [@olh-assumptions].
 
 # Resolution {#sec-resolution}
 
@@ -92,7 +92,7 @@ The last backup of the warehouse was restored to a temporary server on 6 Decembe
 
 # Detection {#sec-detection}
 
-A person asked. No monitor could have caught the gap, because nothing ran. The repeated usage analysis in action VAT-05 is the detection we lacked: the run of January 2028 would have appeared in it.
+A person asked. No monitor could have caught the gap, because nothing ran. The repeated usage analysis in action VAT-05 is the detection we lacked: a repeat in May 2028, six months after the first, would have seen the run of 10 January 2028 while the query log still held it.
 
 # Action Items {#sec-action_items}
 
@@ -110,13 +110,13 @@ A person asked. No monitor could have caught the gap, because nothing ran. The r
 
 - One usage window for all content, set by how long a log was kept.
 - Notices to people, not to departments.
-- One analysis for a wave of fourteen months.
+- One analysis for a wave of thirteen months.
 - Logic left on a server that was about to be switched off.
 
 ## Where we got lucky {#sec-got_lucky}
 
 - The request came five weeks after switch-off. Version 1.0 of the plan kept backups for 90 days; at day 91 the procedure would have been gone.
-- The deadline left four days, and the work took four.
+- The deadline left six days, and the work took four.
 
 # Timeline {#sec-timeline}
 

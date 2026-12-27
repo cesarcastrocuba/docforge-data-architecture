@@ -67,20 +67,20 @@ Two rows changed tier in version 2.0. Store planning documents and supplier cont
 # Continuity Strategies {#sec-continuity_strategies}
 
 - **Keys and backup catalog, multi-site.** Every lakehouse key is generated in the retailer's hardware module, imported into both regions' key services and escrowed in the vault's hardware partition; the backup catalog is replicated to the vault [@kr-handbook-17-6].
-- **Available stock, warm standby.** The product's second region takes over within an hour; it is not restored from backup.
-- **Lakehouse tables, backup and restore.** Daily backups kept 35 days, each generation under its own key; monthly copies pulled into the vault and kept a year [@kr-handbook-17-6].
+- **Available stock, warm standby.** Governance put the available stock data product in tier 1 because product pages and reservations read it. Its second region takes over within an hour; it is not restored from backup.
+- **Lakehouse tables, backup and restore.** Daily backups kept 35 days, each generation under its own key; monthly copies pulled into the vault and kept a year [@kr-handbook-17-6]. Tier-2 tables, the Finance domain's, also get table snapshots every four hours, kept seven days in the separate backup account: a daily backup alone cannot meet a four-hour RPO [@kr-assumptions].
 - **File data, backup and restore.** Nightly immutable snapshots in a separate backup account and, since November 2028, pulled copies in the vault [@kr-handbook-18-6].
 
 ## Restore rate in files, not only bytes {#sec-files}
 
 A restore plan states both rates and takes the slower. For file data the slower is almost always files: each file needs several metadata operations, and a file service has a limit on them per service [@kr-handbook-18-6].
 
-| Data set | Files | Size | At 38 files/s (September) | At 140 files/s (November test) |
-| :--- | :--- | :--- | :--- | :--- |
-| Store planning documents | About 0.4 million | 1.1 TB | About 3 h | About 50 min |
-| Supplier contracts | About 0.25 million | 0.6 TB | About 2 h | About 30 min |
-| Scanned delivery notes | About 1.6 million | 3.2 TB | About 12 h | About 3 h 10 min |
-| Department shares | About 1.95 million | 4.1 TB | About 14 h | About 3 h 50 min |
+| Data set | Files | Size | At 38 files/s (September) | At 50 files/s (planning rate) | At 140 files/s (November test) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Store planning documents | About 0.4 million | 1.1 TB | About 3 h | About 2 h 15 min | About 50 min |
+| Supplier contracts | About 0.25 million | 0.6 TB | About 2 h | About 1 h 25 min | About 30 min |
+| Scanned delivery notes | About 1.6 million | 3.2 TB | About 12 h | About 8 h 50 min | About 3 h 10 min |
+| Department shares | About 1.95 million | 4.1 TB | About 14 h | About 10 h 50 min | About 3 h 50 min |
 
 : Restore time per data set, in files per second [@kr-handbook-18-6] [@kr-assumptions] {#tbl-files}
 

@@ -10,4 +10,5 @@ time,event,source
 2028-09-19T11:00:00+02:00,Store planning and supplier contracts; restored by Monday night and scanned overnight; opened to users with their main department shares,Incident record
 2028-09-19T22:40:00+02:00,Restore of all 4.2 million files complete after about 31 hours,Restore log
 2028-09-20T08:00:00+02:00,All shares open after the scan found no infected file in the restored data,Incident record
+2028-09-20T16:00:00+02:00,General counsel decides on the data protection officer's advice: breach of availability recorded in the register; no notification to the authority; employees informed,Breach register
 2028-10-06T10:00:00+02:00,Postmortem review with the incident team; the platform team and the acquired chain's IT,Postmortem

@@ -53,7 +53,7 @@ Chosen option: "Keys per domain and class, data keys per table and backup genera
 - **Data keys.** Each table has its own data keys, wrapped by its domain key [@kr-handbook-17-6].
 - **Backup generations.** Each daily backup generation has its own key, destroyed at the end of its 35-day retention; monthly vault copies have keys destroyed after one year [@kr-handbook-17-6].
 - **Separation of duties.** Domain data owners own their keys; the platform team administers them without rights to read restricted data [@kr-handbook-17-6].
-- **Individual erasure.** Rows are removed from tables with snapshot expiry; copies in backups become unreadable when their generation's key is destroyed, within the 35 days that the erasure procedure tells the person about [@kr-handbook-17-6] [@kr-gdpr-17].
+- **Individual erasure.** Rows are removed from tables with snapshot expiry; copies in backups become unreadable when their generation's key is destroyed, within 35 days for daily backups and within a year for monthly vault copies, which is what the erasure procedure tells the person [@kr-handbook-17-6] [@kr-gdpr-17].
 - **Escrow.** The original of every key-encryption key goes from the retailer's hardware module to the vault's hardware partition, as the vault's rule requires for keys that protect data in its scope. An escrow job compares the escrowed originals with the keys in use [@kr-handbook-17-6].
 
 ```diagram

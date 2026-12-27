@@ -112,7 +112,7 @@ The panel reviewed each product against its own contract. It did not compare two
 
 The panel attaches three conditions and accepts one item:
 
-1. **PE-02, month-end.** Gross margin partitioned by month before the October close on 27 October 2028. Until then, finance controlling runs month-end from the old tables, as today.
+1. **PE-02, month-end.** Gross margin partitioned by month before the October month-end close, which starts on 1 November 2028. Until then, finance controlling runs month-end from the old tables, as today.
 2. **OE-04 and CO-02, old reports and extracts.** The finance month-end reports move to the products by 31 December 2028; the last three extracts retire by 31 January 2029.
 3. **RE-04, consumers that act.** Before any consumer places orders, sets prices or pays on these products, its owner shows the panel what it does when a product is late.
 4. **RE-02, accepted.** Freshness per source is not required for go-live. It is reviewed at the second-year plan, by 30 June 2029.

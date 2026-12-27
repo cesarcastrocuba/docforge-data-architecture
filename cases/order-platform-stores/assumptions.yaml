@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives 18 patterns and the four group targets, not the split."
     status: proposed
   - id: scores
-    value: "the anchors, the scores of the three designs, the five other weight sets and their totals; placement at 190 ms with baskets and search on the order database and 96 ms under consensus; masked copies of a year of orders"
+    value: "the anchors, the three-year costs (2.4, 2.9, 3.0 and 4.6 million euros), the latency budgets (80 ms order transaction, 120 ms reservation, 250 ms checkout), the scores of the three designs, the five other weight sets and their totals; placement at 190 ms with baskets and search on the order database and 96 ms under consensus; masked copies of a year of orders"
     used_in: [tech-eval, quality-scenarios, case]
     why: "The handbook gives the weights for orders, the three designs and the proof measures of the chosen design."
     status: proposed

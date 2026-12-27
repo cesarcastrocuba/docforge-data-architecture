@@ -27,7 +27,7 @@ document_control:
     - version: "1.1.0"
       date: "2028-04-07"
       author: "Data architect, search and AI"
-      changes: "After the HR drafts of 22 March 2028: a document without a status is never indexed; HR drafts in a drive outside the index; monthly review of the 14 drives' permissions; indexed group list shown to drive owners"
+      changes: "After the HR drafts of 22 March 2028: a document without a status is never indexed; HR drafts in a drive outside the index; monthly review of the 14 drives' permissions and an alert on groups granting all staff, both due by 30 April; indexed group list shown to drive owners"
     - version: "1.2.0"
       date: "2028-09-15"
       author: "Data architect, search and AI"
@@ -57,7 +57,7 @@ title: "Documents, passages and the fields that filter them"
 alt: "A drive holds zero or more source documents and grants access to groups. Each source document has one status and is split into zero or more passages. Each passage carries one or more access fields copied from its drive's groups. A source document may have one exclusion record if the personal data scan excluded it. Evaluation questions, in the catalog below, are not drawn."
 entities:
   - {id: drv, name: drive, attributes: ["PK drive_id", "owner", "groups with read access"], at: [0, 0]}
-  - {id: doc, name: source_document, attributes: ["PK document_id", "FK drive_id", "version", "country, format, language"], at: [0, 1]}
+  - {id: doc, name: source_document, attributes: ["PK document_id, version", "FK drive_id", "country, format, language"], at: [0, 1]}
   - {id: st, name: document_status, attributes: ["PK document_id, version", "status: draft or approved", "superseded_by, valid_from, valid_to"], at: [1, 2]}
   - {id: exc, name: exclusion_record, attributes: ["PK exclusion_id", "FK document_id", "reason: personal data or failed"], at: [0, 2]}
   - {id: psg, name: passage, attributes: ["PK passage_id", "FK document_id", "text with table headings", "vector, model, dimensions"], at: [1, 1]}
@@ -143,12 +143,12 @@ Each passage carries its document identifier and version, country, store format,
 
 **The index adds no permission and removes none.** It copies the drives' read groups every five minutes and filters on them at query time [@pix-handbook-21-3]. That is the requirement, and it is also the risk: whatever a drive grants by mistake, the index serves. In the pilot an old group, "all staff, temporary", gave every employee read access to the whole HR procedures drive, and the assistant made about 230 drafts findable in seconds [@pix-handbook-21-6].
 
-Since version 1.1:
+Since version 1.1, with the date each control went live:
 
-- a document without a status is never indexed, whatever its permissions, and drafts are never read [@pix-handbook-21-6];
-- the HR drafts live in a separate drive outside the index [@pix-handbook-21-6];
-- the owners of the 14 drives review their permissions every month, with the list of groups the index holds for their drive [@pix-handbook-21-6];
-- a new group that grants read access to all staff raises an alert, and the index syncs it only after the drive owner confirms it [@pix-assumptions].
+- a document without a status is never indexed, whatever its permissions, and drafts are never read, since 24 March 2028 [@pix-handbook-21-6];
+- the HR drafts live in a separate drive outside the index, since 23 March 2028 [@pix-handbook-21-6];
+- the owners of the 14 drives review their permissions every month, with the list of groups the index holds for their drive, since the first review on 30 April 2028 [@pix-handbook-21-6];
+- a new group that grants read access to all staff raises an alert, and the index syncs it only after the drive owner confirms it, since 28 April 2028 [@pix-assumptions].
 
 Personal data is scanned before indexing: about 440 documents excluded and about 800 redacted on the first run [@pix-handbook-21-6].
 
