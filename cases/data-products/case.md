@@ -140,3 +140,6 @@ These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [One view of stock, from strategy to code](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/stock-visibility/index.html)
 - *AI systems architecture cases*: [Our best figures were our worst weeks](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/fresh-food-forecast/index.html)
+- *Data governance cases*: [Sixty owners and one policy set](https://cesarcastrocuba.github.io/docforge-data-governance/site/governance-office/index.html)
+- *Data governance cases*: [Patterns, not people](https://cesarcastrocuba.github.io/docforge-data-governance/site/partner-sharing/index.html)
+- *Data engineering cases*: [The cent that came back](https://cesarcastrocuba.github.io/docforge-data-engineering/site/store-sales-pipeline/index.html)
