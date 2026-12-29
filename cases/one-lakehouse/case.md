@@ -16,7 +16,7 @@ illustrative and listed in `assumptions.yaml`.
 
 Quillmere Retail Group has three analytical platforms, one per division. The own stores report from
 a nineteen-year-old on-premises warehouse. The online division runs a Hadoop cluster from 2016. The
-acquired Vantmoor chain brought its own cloud warehouse *(handbook 13.6)*. The warehouse and the cluster
+marketplace division runs its own cloud warehouse *(handbook 13.6; division assumed)*. The warehouse and the cluster
 run at the colocated secondary site, not in the owned primary data centre that the retailer empties by
 June 2028 *(assumed)*. Each platform keeps its own copy of sales, products and customers. The chief data officer has set the direction: one cloud
 lakehouse and one reporting tool *(handbook 11.6)*. This case follows the move from the business case
@@ -38,16 +38,16 @@ of June 2027 to the last switch-off in October 2028, and the report that went mi
 
 | Platform | Division | Size | Use |
 | --- | --- | --- | --- |
-| On-premises warehouse | Own stores | About 48 TB; about 600 core tables | About 1,900 reports in two tools *(handbook 11.6)* |
+| On-premises warehouse | Own stores | About 48 TB; about 600 core tables | About 1,900 reports in two tools: the group's reporting tool and the warehouse's own report server *(handbook 11.6; tools assumed)* |
 | Hadoop cluster | Online division | 46 nodes, about 1.1 PB raw, about 370 TB of data; about 40 % unread in 18 months | 412 scheduled jobs *(handbook 12.6)* |
-| Cloud warehouse | Acquired chain | Not measured at the start | Its own reports *(handbook 13.6)* |
+| Cloud warehouse | Marketplace division | About 70 TB (the two warehouses about 120 TB, handbook 13.6) | Its own reports *(handbook 13.6)* |
 | All three | | About 4,600 tables | Three copies of sales history *(handbook 13.6)* |
 
 ## 4. The problem
 
 *How can three divisions move to one analytical platform before two support dates, without stopping
 finance's monthly close, and without carrying the old platforms' unused data and logic with them?*
-The question is not how to copy 400 terabytes. It is how to know what is used, by whom, and through
+The question is not how to copy 0.9 petabytes. It is how to know what is used, by whom, and through
 which door.
 
 ## 5. Objectives and success measures
@@ -98,7 +98,7 @@ in 2029.
 
 ## 10. Assumptions and open questions
 
-The calendar, the cash flows, the options' scores and the costs of the acquired chain's warehouse are
+The calendar, the cash flows, the options' scores and the costs of the marketplace division's warehouse are
 illustrative; `assumptions.yaml` lists them.
 
 ## 11. What is asked of the architect
@@ -143,8 +143,9 @@ illustrative; `assumptions.yaml` lists them.
 
 ## Provenance
 
-The facts come from Sections 11.6, 12.6, 13.6 and 19.6 of the *Data Architecture Handbook*. The
-lakehouse's 0.9 petabytes are part of the 2.1 petabytes of the estate map in Section 1.6.
+The facts come from Sections 11.6, 12.6, 13.6 and 19.6 of the *Data Architecture Handbook*. The old
+platforms' 0.9 petabytes are part of the 2.1 petabytes of the estate map in Section 1.6. The lakehouse
+reaches about 0.9 petabytes two years after go-live (Section 13.6).
 
 ## Related cases in the library
 

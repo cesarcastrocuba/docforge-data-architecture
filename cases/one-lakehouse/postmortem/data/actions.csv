@@ -1,8 +1,8 @@
 id,action,type,priority,owner,due,status,ticket
-VAT-01,"Use at least 13 months of usage for anything financial or regulatory; verified by re-running the analysis on the acquired chain's archived history",prevent,p0,Lead data architect,2028-12-15,done,LH-201
+VAT-01,"Use at least 13 months of usage for anything financial or regulatory; verified by re-running the analysis on the marketplace warehouse's archived history",prevent,p0,Lead data architect,2028-12-15,done,LH-201
 VAT-02,"Send notices to the owning department's mailbox and its head, not to a person; verified by a test notice to each department",prevent,p0,Lead data architect,2028-12-15,done,LH-202
 VAT-03,"Export all retired logic (procedures, views, report definitions) to text readable without the old platform; verified by rebuilding two retired reports from the export alone",mitigate,p0,Data platform team,2028-12-13,done,LH-203
 VAT-04,"Keep the last backups of a switched-off platform until the next year-end close is complete",mitigate,p1,Lead of the data platform team,2028-12-15,done,LH-204
-VAT-05,"Repeat the usage analysis every six months until switch-off, and once more in the month before it; export the query log continuously so that it covers 13 months",detect,p1,Lead data architect,2029-01-31,open,LH-205
+VAT-05,"For any future platform retirement, starting with the warehouse's old ETL tool, repeat the usage analysis every six months until switch-off, and once more in the month before it; export the query log continuously so that it covers 13 months",detect,p1,Lead data architect,2029-01-31,open,LH-205
 VAT-06,"Ask finance, tax and legal for their calendar of yearly and event-driven reports before a retirement wave",prevent,p1,Head of tax,2029-01-31,open,LH-206
 VAT-07,"Review the 37 procedures that no migrated report used, with their departments",mitigate,p1,Heads of analytics of the three divisions,2029-02-28,open,LH-207

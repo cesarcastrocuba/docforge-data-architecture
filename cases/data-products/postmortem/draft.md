@@ -27,7 +27,7 @@ document_control:
   reviewers:
     - "Head of store operations"
     - "Product owner for data, Finance"
-    - "Acquired chain IT"
+    - "Store systems team"
   approvers:
     - "Chief data officer"
     - "Head of supply chain"
@@ -35,7 +35,7 @@ document_control:
 
 # Summary {#sec-summary}
 
-On Tuesday, 6 March 2029, at 15:10, a regional manager asked why total sales on the dashboard had dropped by about 9 % since Monday, while the stores reported normal trade. The sales of the 40 acquired stores had stopped arriving on Monday at about 13:00. A certificate change on the acquired chain's file transfer server had stopped the till export; no file meant no load, and every job that ran found nothing to do and succeeded [@dp-handbook-22-6] [@dp-assumptions].
+On Tuesday, 6 March 2029, at 15:10, a regional manager asked why total sales on the dashboard had dropped by about 9 % since Monday, while the stores reported normal trade. The sales of the 40 acquired stores had stopped arriving on Monday at about 13:00. A certificate change on the stores' file transfer server had stopped the till export; no file meant no load, and every job that ran found nothing to do and succeeded [@dp-handbook-22-6] [@dp-assumptions].
 
 For about 26 hours the data of 40 stores was frozen. Replenishment ran twice on it and over-ordered fresh goods for Wednesday and Thursday deliveries. The net sales product and the dashboards published on time, with the gap. The transfer was repaired within an hour of discovery, the backlog loaded, and the products recomputed [@dp-handbook-22-6].
 
@@ -68,7 +68,7 @@ This review names roles and never people.
 | Row counts | The row count of the sales table shows missing data | 180 other stores kept loading; 40 stores' afternoon is a small share of the total [@dp-handbook-22-6] |
 | Product freshness | A green freshness on the net sales port means fresh data | The port was published on time; its freshness measured the publication, not the age of each source |
 | Readiness review | RE-02 accepted for products that report | Replenishment reads the same tables directly and acts on them; it was outside the review |
-| Change notice | The acquired chain's IT tells us about changes that affect the feed | The certificate change was routine for them and announced to no one outside |
+| Change notice | The store systems team tells us about changes that affect the feed | The certificate change was routine for them and announced to no one outside |
 
 : Factors and the information available {#tbl-factors}
 
@@ -79,7 +79,7 @@ type: dataflow
 id: fig-path
 orientation: portrait
 title: "A late feed passed job monitoring and reached dashboards and replenishment"
-alt: "The acquired chain's tills write hourly files through the transfer server, which stopped after a certificate change. The load and merge jobs ran and succeeded with no new files. The store sales tables kept the 40 stores frozen while 180 other stores loaded. The net sales product and the dashboards showed a 9 percent drop. Replenishment ran twice and over-ordered fresh goods. The regional manager saw the drop and asked on Tuesday."
+alt: "The 40 acquired stores' tills write hourly files through the transfer server, which stopped after a certificate change. The load and merge jobs ran and succeeded with no new files. The store sales tables kept the 40 stores frozen while 180 other stores loaded. The net sales product and the dashboards showed a 9 percent drop. Replenishment ran twice and over-ordered fresh goods. The regional manager saw the drop and asked on Tuesday."
 elements:
   - {id: tills, kind: external, label: "Acquired tills", at: [0, 0]}
   - {id: sftp, kind: process, label: "Transfer server", at: [0, 1]}
@@ -111,11 +111,11 @@ relations:
 
 # Trigger {#sec-trigger}
 
-The acquired chain's IT replaced the certificate of its file transfer server on Monday at 12:40. The till export did not trust the new certificate and stopped writing files without an alert on either side [@dp-handbook-22-6] [@dp-assumptions].
+The store systems team replaced the certificate of the stores' file transfer server on Monday at 12:40. The till export did not trust the new certificate and stopped writing files without an alert on either side [@dp-handbook-22-6] [@dp-assumptions].
 
 # Resolution {#sec-resolution}
 
-The acquired chain's IT restored a trusted certificate at 16:20 on Tuesday, and the till export resent the 27 missing hourly files. The backlog was loaded and merged by 17:05. Net sales and the dashboards were recomputed overnight and a notice went to their consumers on Wednesday morning. Wednesday's orders for the 40 stores had already left; replenishment recomputed Friday's orders from correct data on Thursday, and the excess was counted on Thursday [@dp-handbook-22-6] [@dp-assumptions].
+The store systems team restored a trusted certificate at 16:20 on Tuesday, and the till export resent the 27 missing hourly files. The backlog was loaded and merged by 17:05. Net sales and the dashboards were recomputed overnight and a notice went to their consumers on Wednesday morning. Wednesday's orders for the 40 stores had already left; replenishment recomputed Friday's orders from correct data on Thursday, and the excess was counted on Thursday [@dp-handbook-22-6] [@dp-assumptions].
 
 # Detection {#sec-detection}
 
@@ -146,7 +146,7 @@ The team compared three ways to prevent a repeat: more job monitoring on the int
 ## Where we got lucky {#sec-got_lucky}
 
 - The failure began on a Monday. Over a weekend, with no manager looking at the dashboard, replenishment would have run four times.
-- The files were resent, not lost; the acquired chain's export keeps a week.
+- The files were resent, not lost; the till export keeps a week.
 
 # Timeline {#sec-timeline}
 

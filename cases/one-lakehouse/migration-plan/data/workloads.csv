@@ -1,7 +1,7 @@
 id,name,strategy,wave,depends_on,complexity,owner,target
 WL-01,Own stores' core models,refactor,1,,high,Lead data architect,"About 600 core tables rebuilt as about 180"
 WL-02,Available stock table,refactor,1,,medium,Data platform team,"One open table written by a stream"
-WL-03,Acquired chain's warehouse tables and reports,replatform,2,WL-01,medium,Analytics, acquired chain,"Reports reconciled; contract ended"
+WL-03,Marketplace warehouse tables and reports,replatform,2,WL-01,medium,Analytics, marketplace division,"Reports reconciled; contract ended"
 WL-04,Hadoop data in use with an owner,replatform,3,WL-01,high,Analytics, online division,"About 150 TB as compacted open tables"
 WL-05,Hadoop data uncertain or retained,relocate,3,,low,Data platform team,"About 70 TB in the archive tier"
 WL-06,Hadoop data unused and without owner,retire,3,,low,Data protection officer,"About 150 TB deleted after 60 days' notice"
@@ -9,4 +9,4 @@ WL-07,Hadoop jobs with readers,refactor,3,WL-04,high,Analytics, online division,
 WL-08,Hadoop jobs without readers,retire,3,,low,Data platform team,"252 jobs switched off"
 WL-09,Warehouse reports in use,replatform,4,WL-01,high,Analytics, three divisions,"About 640: 410 migrated, 230 merged"
 WL-10,Warehouse reports unused,retire,4,,low,Lead data architect,"About 1260 retired after two notices"
-WL-11,Second reporting tool,retire,4,WL-09,low,Analytics, own stores,"Licence ended with the warehouse"
+WL-11,Warehouse report server,retire,4,WL-09,low,Analytics, own stores,"Licence ended with the warehouse"

@@ -83,7 +83,7 @@ The day was 26 November 2027. Each scenario is read against what happened, not o
 | QS-01 Order placement | 4,800 a second under 80 ms | Peak 4,650 a second; checkout under 80 ms | Yes |
 | QS-04 Search freshness | 30 s | Within 30 s all day | Yes |
 | QS-06 Read your own order | Not written | Replicas up to 40 s behind; about 1,650 duplicate orders before 13:00 | **No scenario** |
-| QS-09 Loss of a region | Majority takes over in under 5 minutes; no committed reservation lost | Region B isolated 11 minutes; leadership moved in about 10 s; online sales continued | Yes |
+| QS-09 Loss of a region | Majority takes over in under 5 minutes; no committed reservation lost | Network partition cut region B off for 11 minutes; leadership moved in about 10 s; online sales continued | Yes |
 | QS-10 Return of a region | Not written | 187 orders confirmed for items already sold by offline tills | **No scenario** |
 | QS-11 Headroom | Under 60 % processor | 58 % at peak | Yes |
 

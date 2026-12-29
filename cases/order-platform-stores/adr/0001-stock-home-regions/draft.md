@@ -27,7 +27,7 @@ diagram_style: classic
 
 Available stock is the retailer's first enterprise data product, owned by Supply Chain. Its freshness is 60 seconds from a store sale [@ops-handbook-10-6]. At checkout, the order platform reserves stock per product and location by calling the stock service. On Black Friday, stock updates reach about **3,000 a second** across stores, warehouses and online orders [@ops-handbook-10-6].
 
-The stock service runs active-passive across the retailer's two cloud regions. On 18 January 2027 a regional incident forced a failover, and online sales stopped for **50 minutes** while the passive side took over [@ops-handbook-10-6] [@ops-assumptions]. The next Black Friday is on 26 November 2027.
+The stock service runs active-passive across the retailer's two cloud regions. In the regional failover test of February 2027, online sales stopped for **50 minutes** while the passive side took over [@ops-handbook-10-6] [@ops-assumptions]. The next Black Friday is on 26 November 2027.
 
 Both regions serve stores and online traffic. How should stock reservations be written, so that a region can be lost on the busiest day without stopping online sales and without selling the same last item twice?
 
@@ -148,7 +148,7 @@ relations:
 
 *Note added on 9 December 2027. The decision above stays accepted.*
 
-On Black Friday, 26 November 2027, a network incident isolated region B for **11 minutes**. The isolated side stopped accepting reservations; leadership for its locations moved to the surviving majority in about **ten seconds**, and online sales continued with a short rise in latency [@ops-handbook-10-6]. After the network returned, locations were moved back for latency. Over the next hour, **187 online orders** were confirmed for items that were already out of stock in stores of region B [@ops-handbook-10-6].
+On Black Friday, 26 November 2027, a network partition cut region B off from region A and the witness for **11 minutes**. Region B kept running, so it was not a regional outage. The isolated side stopped accepting reservations; leadership for its locations moved to the surviving majority in about **ten seconds**, and online sales continued with a short rise in latency [@ops-handbook-10-6]. After the network returned, locations were moved back for latency. Over the next hour, **187 online orders** were confirmed for items that were already out of stock in stores of region B [@ops-handbook-10-6].
 
 During the isolation the tills in those stores had kept selling offline, as designed. When the connection returned, their buffered sales arrived after the online reservations made in region A. Each system had followed its rules. Together they oversold. The guarantee table above described reservations and replicas. It did not mention tills that sell without asking.
 
