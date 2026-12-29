@@ -168,3 +168,4 @@ These cases of other handbooks take up a related subject.
 - *Enterprise architecture cases*: [Retiring the ERP and leaving the data centre](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/erp-datacentre-exit/index.html)
 - *Software architecture cases*: [The annual sale](https://cesarcastrocuba.github.io/docforge-software-architecture/site/annual-sale/index.html)
 - *Solutions architecture cases*: [Multi-region SaaS resilience](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/multi-region-saas/index.html)
+- *Data engineering cases*: [The cent that came back](https://cesarcastrocuba.github.io/docforge-data-engineering/site/store-sales-pipeline/index.html)
