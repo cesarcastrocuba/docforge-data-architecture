@@ -5,9 +5,9 @@
 case: data-products
 assumptions:
   - id: client-profile
-    value: "Quillmere Retail Group, 220 stores: 180 own and 40 of the acquired Vantmoor chain; one lakehouse since January 2028; the 40 acquired stores received a newer group till model in their 2026 store waves; its sales stream integration is not ready, so their tills still export hourly files through a file transfer server that the store systems team runs"
+    value: "Quillmere Retail Group, 220 stores (180 own and 40 of the acquired Vantmoor chain, all on the group's tills since 2026) and 62 franchise shops; one lakehouse since January 2028; the franchise shops keep their own till and stock systems, whose export writes hourly files through the franchise file transfer server that the franchise systems team runs"
     used_in: [case, reference-arch, readiness, postmortem]
-    why: "The handbook leaves the retailer unnamed and gives the 40 stores' separate feed without dates."
+    why: "The handbook leaves the retailer unnamed and gives the franchise shops' separate feed without dates or team names."
     status: proposed
   - id: calendar
     value: "review of questions February to March 2028; twelve products approved Tuesday 4 April 2028; reference architecture 1.0 on 28 April 2028, 1.1 on 30 March 2029, 1.2 on 25 May 2029; readiness review 19 and 21 September 2028; first three products live Monday 2 October 2028; feed stopped Monday 5 March 2029 at 12:40, found Tuesday 6 March at 15:10, backlog loaded 17:05, resolved Thursday 8 March; postmortem 23 March 2029; reconciliation 19 April 2029; glossary decision 10 May 2029; nine products live by January 2030"

@@ -1,14 +1,14 @@
 time,event,source
-2029-03-05T12:40:00+01:00,The store systems team replaces the certificate of the file transfer server; the till export can no longer connect and stops writing files,Store systems change record
+2029-03-05T12:40:00+01:00,The franchise systems team replaces the certificate of the franchise file transfer server; the franchise till export can no longer connect and stops writing files,Store systems change record
 2029-03-05T13:00:00+01:00,First hourly file missing; the load job finds no new files and ends successfully; the merge job merges nothing and ends successfully,Pipeline run history
-2029-03-05T18:00:00+01:00,Row count check on the store sales tables passes; 180 stores keep loading through the tills' feed,Observability history
-2029-03-06T02:00:00+01:00,Replenishment runs for all stores; for the 40 acquired stores it sees no sales since Monday noon,Replenishment log
-2029-03-06T06:00:00+01:00,Net sales product published on time with the 40 stores' Monday afternoon missing; freshness of the port shown as green,Catalog history
+2029-03-05T18:00:00+01:00,Row count check on the store sales tables passes; the 220 stores keep loading through the tills' feed,Observability history
+2029-03-06T02:00:00+01:00,Replenishment runs for all stores; for the 62 franchise shops it sees no sales since Monday noon,Replenishment log
+2029-03-06T06:00:00+01:00,Net sales product published on time with the franchise shops' Monday afternoon missing; freshness of the port shown as green,Catalog history
 2029-03-06T14:00:00+01:00,Replenishment runs a second time on the frozen data; orders for Wednesday and Thursday deliveries leave,Replenishment log
 2029-03-06T15:10:00+01:00,A regional manager asks why sales on the dashboard fell about 9 % since Monday while stores report normal trade,Service desk ticket
-2029-03-06T15:35:00+01:00,On-call data engineer finds that the last file of the 40 stores arrived at 12:02 on Monday; incident opened as sev2,Incident record
-2029-03-06T16:20:00+01:00,The store systems team restores the trusted certificate; the till export resends the 27 missing hourly files,Store systems change record
-2029-03-06T17:05:00+01:00,Backlog loaded and merged; the 40 stores current again; replenishment's Wednesday orders for the 40 stores cannot be recalled,Pipeline run history
+2029-03-06T15:35:00+01:00,On-call data engineer finds that the last file of the franchise shops arrived at 12:02 on Monday; incident opened as sev2,Incident record
+2029-03-06T16:20:00+01:00,The franchise systems team restores the trusted certificate; the franchise till export resends the 27 missing hourly files,Store systems change record
+2029-03-06T17:05:00+01:00,Backlog loaded and merged; the 62 shops current again; replenishment's Wednesday orders for the 62 shops cannot be recalled,Pipeline run history
 2029-03-07T06:00:00+01:00,Net sales and the dashboards recomputed for Monday and Tuesday; notice to the owners of eleven registered consumers,Catalog history
-2029-03-08T16:00:00+01:00,Replenishment recomputed for Friday deliveries; excess fresh goods from Wednesday and Thursday counted in the 40 stores; incident resolved,Incident record
-2029-03-23T10:00:00+01:00,Postmortem review with Supply Chain; store operations; the platform team and the store systems team,Postmortem
+2029-03-08T16:00:00+01:00,Replenishment recomputed for Friday deliveries; excess fresh goods from Wednesday and Thursday counted in the 62 shops; incident resolved,Incident record
+2029-03-23T10:00:00+01:00,Postmortem review with Supply Chain; store operations; the platform team and the franchise systems team,Postmortem

@@ -27,7 +27,7 @@ document_control:
   reviewers:
     - "Head of store operations"
     - "Product owner for data, Finance"
-    - "Store systems team"
+    - "Franchise systems team"
   approvers:
     - "Chief data officer"
     - "Head of supply chain"
@@ -35,9 +35,9 @@ document_control:
 
 # Summary {#sec-summary}
 
-On Tuesday, 6 March 2029, at 15:10, a regional manager asked why total sales on the dashboard had dropped by about 9 % since Monday, while the stores reported normal trade. The sales of the 40 acquired stores had stopped arriving on Monday at about 13:00. A certificate change on the stores' file transfer server had stopped the till export; no file meant no load, and every job that ran found nothing to do and succeeded [@dp-handbook-22-6] [@dp-assumptions].
+On Tuesday, 6 March 2029, at 15:10, a regional manager asked why total sales on the dashboard had dropped by about 9 % since Monday, while the stores reported normal trade. The sales of the 62 franchise shops had stopped arriving on Monday at about 13:00. A certificate change on the franchise file transfer server had stopped the franchise till export; no file meant no load, and every job that ran found nothing to do and succeeded [@dp-handbook-22-6] [@dp-assumptions].
 
-For about 26 hours the data of 40 stores was frozen. Replenishment ran twice on it and over-ordered fresh goods for Wednesday and Thursday deliveries. The net sales product and the dashboards published on time, with the gap. The transfer was repaired within an hour of discovery, the backlog loaded, and the products recomputed [@dp-handbook-22-6].
+For about 26 hours the data of 62 franchise shops was frozen. Replenishment ran twice on it and over-ordered fresh goods for Wednesday and Thursday deliveries. The net sales product and the dashboards published on time, with the gap. The transfer was repaired within an hour of discovery, the backlog loaded, and the products recomputed [@dp-handbook-22-6].
 
 <!-- postmortem-metrics -->
 
@@ -51,9 +51,9 @@ This review names roles and never people.
 
 | Measure | Value |
 | :--- | :--- |
-| Stores with frozen sales | 40 of 220, for about 26 hours [@dp-handbook-22-6] |
+| Shops with frozen sales | All 62 franchise shops, for about 26 hours [@dp-handbook-22-6] |
 | Replenishment runs on frozen data | Two, at 02:00 and 14:00 on Tuesday [@dp-assumptions] |
-| Excess deliveries | Two days of fresh goods to 40 stores; about 38,000 euros written off [@dp-assumptions] |
+| Excess deliveries | Two days of fresh goods to 62 franchise shops; about 38,000 euros written off [@dp-assumptions] |
 | Products published with the gap | Net sales on Tuesday; gross margin, which reads it, the same morning |
 | Consumers notified | Eleven registered consumers on Wednesday; two more found later by lineage [@dp-assumptions] |
 | Customer impact | None reported; shelves of some ambient goods thin on Thursday in six stores [@dp-assumptions] |
@@ -65,10 +65,10 @@ This review names roles and never people.
 | Factor | What we assumed | What was true |
 | :--- | :--- | :--- |
 | Job monitoring | A problem with the data makes a job fail | The jobs ran on schedule and succeeded with nothing to load [@dp-handbook-22-6] |
-| Row counts | The row count of the sales table shows missing data | 180 other stores kept loading; 40 stores' afternoon is a small share of the total [@dp-handbook-22-6] |
+| Row counts | The row count of the sales table shows missing data | The 220 stores kept loading; the franchise shops produce about 9 % of rows, inside the 15 % band [@dp-handbook-22-6] |
 | Product freshness | A green freshness on the net sales port means fresh data | The port was published on time; its freshness measured the publication, not the age of each source |
 | Readiness review | RE-02 accepted for products that report | Replenishment reads the same tables directly and acts on them; it was outside the review |
-| Change notice | The store systems team tells us about changes that affect the feed | The certificate change was routine for them and announced to no one outside |
+| Change notice | The franchise systems team tells us about changes that affect the feed | The certificate change was routine for them and announced to no one outside |
 
 : Factors and the information available {#tbl-factors}
 
@@ -79,12 +79,12 @@ type: dataflow
 id: fig-path
 orientation: portrait
 title: "A late feed passed job monitoring and reached dashboards and replenishment"
-alt: "The 40 acquired stores' tills write hourly files through the transfer server, which stopped after a certificate change. The load and merge jobs ran and succeeded with no new files. The store sales tables kept the 40 stores frozen while 180 other stores loaded. The net sales product and the dashboards showed a 9 percent drop. Replenishment ran twice and over-ordered fresh goods. The regional manager saw the drop and asked on Tuesday."
+alt: "The franchise shops' tills write hourly files through the franchise transfer server, which stopped after a certificate change. The load and merge jobs ran and succeeded with no new files. The store sales tables kept the 62 franchise shops frozen while the 220 stores loaded. The net sales product and the dashboards showed a 9 percent drop. Replenishment ran twice and over-ordered fresh goods. The regional manager saw the drop and asked on Tuesday."
 elements:
-  - {id: tills, kind: external, label: "Acquired tills", at: [0, 0]}
+  - {id: tills, kind: external, label: "Franchise tills", at: [0, 0]}
   - {id: sftp, kind: process, label: "Transfer server", at: [0, 1]}
   - {id: load, kind: process, label: "Load and merge", at: [1, 1]}
-  - {id: other, kind: external, label: "Tills, 180 stores", at: [1, 0]}
+  - {id: other, kind: external, label: "Tills, 220 stores", at: [1, 0]}
   - {id: sales, kind: store, label: "Store sales tables", at: [2, 1]}
   - {id: net, kind: process, label: "Net sales, dashboards", at: [3, 0]}
   - {id: repl, kind: process, label: "Replenishment", at: [3, 2]}
@@ -111,11 +111,11 @@ relations:
 
 # Trigger {#sec-trigger}
 
-The store systems team replaced the certificate of the stores' file transfer server on Monday at 12:40. The till export did not trust the new certificate and stopped writing files without an alert on either side [@dp-handbook-22-6] [@dp-assumptions].
+The franchise systems team replaced the certificate of the franchise file transfer server on Monday at 12:40. The franchise till export did not trust the new certificate and stopped writing files without an alert on either side [@dp-handbook-22-6] [@dp-assumptions].
 
 # Resolution {#sec-resolution}
 
-The store systems team restored a trusted certificate at 16:20 on Tuesday, and the till export resent the 27 missing hourly files. The backlog was loaded and merged by 17:05. Net sales and the dashboards were recomputed overnight and a notice went to their consumers on Wednesday morning. Wednesday's orders for the 40 stores had already left; replenishment recomputed Friday's orders from correct data on Thursday, and the excess was counted on Thursday [@dp-handbook-22-6] [@dp-assumptions].
+The franchise systems team restored a trusted certificate at 16:20 on Tuesday, and the franchise till export resent the 27 missing hourly files. The backlog was loaded and merged by 17:05. Net sales and the dashboards were recomputed overnight and a notice went to their consumers on Wednesday morning. Wednesday's orders for the 62 shops had already left; replenishment recomputed Friday's orders from correct data on Thursday, and the excess was counted on Thursday [@dp-handbook-22-6] [@dp-assumptions].
 
 # Detection {#sec-detection}
 
