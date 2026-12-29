@@ -169,3 +169,4 @@ These cases of other handbooks take up a related subject.
 - *Software architecture cases*: [The annual sale](https://cesarcastrocuba.github.io/docforge-software-architecture/site/annual-sale/index.html)
 - *Solutions architecture cases*: [Multi-region SaaS resilience](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/multi-region-saas/index.html)
 - *Data engineering cases*: [The cent that came back](https://cesarcastrocuba.github.io/docforge-data-engineering/site/store-sales-pipeline/index.html)
+- *Enterprise cloud strategy cases*: [An exit plan the auditors accepted, and a region outage on a Saturday](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/exit-region-outage/index.html)
