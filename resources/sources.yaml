@@ -74,6 +74,21 @@ sources:
     title: "One lakehouse instead of three platforms: illustrative assumptions (cases/one-lakehouse/assumptions.yaml)"
     publisher: "DocForge data architecture examples"
     date: "2026-12-27"
+  - id: olh-handbook-19-6
+    title: "Data Architecture Handbook, Section 19.6: Worked Example — Halving the Query Bill"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch19-performance-scale-cost.qmd"
+  - id: olh-green-book-ob
+    title: "Green Book supplementary guidance: optimism bias"
+    publisher: "HM Treasury"
+    date: "2013-04-21"
+    url: "https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias"
+  - id: olh-nist-800-88
+    title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization"
+    publisher: "National Institute of Standards and Technology"
+    date: "2025-09"
+    url: "https://csrc.nist.gov/pubs/sp/800/88/r2/final"
   - id: dp-handbook-15-1
     title: "Data Architecture Handbook, Section 15.1: Data Mesh Architecture"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"

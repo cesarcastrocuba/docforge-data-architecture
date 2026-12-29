@@ -128,9 +128,9 @@ The first contract of this product, in October 2028, held one measure called *ne
 
 ## Health per source {#sec-health}
 
-Version 1.0 showed the freshness and completeness of each output port. A product with one source needs nothing more. The store sales data behind net sales has two: the order platform's feed for 180 stores and the acquired chain's hourly files for 40 [@dp-handbook-22-6]. On 5 March 2029 the files stopped; the jobs succeeded with nothing to load, and the row count on the whole table looked normal for about 26 hours [@dp-handbook-22-6] [@dp-assumptions].
+Version 1.0 showed the freshness and completeness of each output port. A product with one source needs nothing more. The store sales data behind net sales has two: the order platform's feed for 180 stores and hourly files for the 40 acquired stores [@dp-handbook-22-6]. On 5 March 2029 the files stopped; the jobs succeeded with nothing to load, and the row count on the whole table looked normal for about 26 hours [@dp-handbook-22-6] [@dp-assumptions].
 
-Version 1.1 measures freshness and volume per input source and per store group, on about 60 data sets critical for monitoring, with baselines from the store operations calendar of opening days [@dp-handbook-22-6]. A consumer that acts, such as replenishment, reads that freshness before it acts and stops for the affected group.
+Version 1.1 measures freshness and volume per input source and per store group, on about 60 data sets critical for monitoring, with baselines from the store service's confirmed calendar of opening days [@dp-handbook-22-6]. A consumer that acts, such as replenishment, reads that freshness before it acts and stops for the affected group.
 
 # Architecture Building Blocks {#sec-architecture_building_blocks}
 
@@ -179,7 +179,7 @@ Each building block is realised on what the retailer already runs: the one lakeh
 
 - Products run on the lakehouse and its catalog only [@dp-handbook-15-6].
 - About 40 % of the domain engineers' time went to products in the first year; a domain without that time does not start a product [@dp-handbook-15-6].
-- The acquired stores' tills export hourly files until the tills are replaced; the file landing is in containment and gets no new consumers [@dp-assumptions].
+- The acquired stores' tills export hourly files until their till model's sales stream integration is ready; the file landing is in containment and gets no new consumers [@dp-assumptions].
 
 # Conformance {#sec-conformance}
 

@@ -100,7 +100,7 @@ The panel reviewed each product against its own contract. It did not compare two
 
 **Operational excellence** rests on contracts that fail a build. On 12 September a test change that removed a field from online orders failed its pipeline before it reached the port. The panel checked that the measure *net sales*, which appears in two products, had one name in both and a term in the glossary (OE-03). It recorded the item as met.
 
-**Reliability** passes on the evidence of one recomputation: August 2028 of net sales in 40 minutes, with equal results. The catalog shows the freshness of each output port. RE-02 is partial: the store sales tables, which net sales reads, are watched for freshness and row count as a whole. The 40 acquired stores' hourly files come through the acquired chain's own transfer, and a gap in them would not change the total much. The panel accepted the item for a product that reports, with observability on more tables in the second year [@dp-handbook-22-6].
+**Reliability** passes on the evidence of one recomputation: August 2028 of net sales in 40 minutes, with equal results. The catalog shows the freshness of each output port. RE-02 is partial: the store sales tables, which net sales reads, are watched for freshness and row count as a whole. The 40 acquired stores' hourly files come through a separate file transfer, and a gap in them would not change the total much. The panel accepted the item for a product that reports, with observability on more tables in the second year [@dp-handbook-22-6].
 
 **Security** needs no condition. All three products are internal and hold no personal fields; consumers can read the output ports only.
 

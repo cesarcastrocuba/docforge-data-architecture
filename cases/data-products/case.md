@@ -28,8 +28,9 @@ questions in February 2028 to the rule for shared measures added in May 2029.
   work in the domains *(handbook 15.6)*.
 - **Four definitions of net sales** in the old reports, which differed by up to 2.7 % *(Data
   Engineering Handbook, 15.6)*.
-- **Forty stores on a separate feed.** Point-of-sale data from the acquired chain's 40 stores comes
-  through its own integration, in hourly files *(handbook 22.6)*.
+- **Forty stores on a separate feed.** Point-of-sale data from the 40 acquired stores comes through
+  a separate integration, in hourly files: their newer till model still exports files *(handbook 22.6;
+  till model assumed)*.
 
 ## 3. Current state
 
@@ -115,8 +116,8 @@ illustrative; `assumptions.yaml` lists them.
   first and left some heavily used tables without a product *(handbook 15.6)*.
 - Each product computes inside its own pipeline, so the semantic layer's single definition does not
   apply to it unless the product reads the metric or reconciles against it *(handbook 15.6)*.
-- Monitors per source and per store group cost a calendar of store opening days that store operations
-  must keep current *(handbook 22.6)*.
+- Monitors per source and per store group need the store service's confirmed calendar of opening
+  days, which store operations must keep current *(handbook 22.6)*.
 
 ## What happened
 

@@ -193,19 +193,20 @@ Baskets expire 30 days after the last activity, with persistence on and no evict
 
 | Store | Recovery tier | RPO | RTO | How |
 | :--- | :--- | :--- | :--- | :--- |
-| Order database, loss of a zone | 1 | Zero | About 1 minute, automatic | Synchronous standby in a second zone |
-| Order database, loss of the region | 1 | 5 minutes | 1 hour by failover; 4 hours by point-in-time restore after corruption | Asynchronous replica in the other region, continuous log archive |
+| Order database, loss of a zone | 1 | Zero | 2 to 4 minutes, automatic | Synchronous standby in a second zone |
+| Order database, loss of the region | 1 | 5 minutes | 4 hours, the tolerance; failover tested at 1 hour 50 minutes in August 2027 | Asynchronous replica in the other region |
+| Order database, corruption | 1 | 5 minutes | 1 hour by point-in-time restore | Continuous log archive |
 | Stock tables | 1 | Zero, majority writes across two regions and a witness | Seconds, automatic | Consensus replicas with a witness in a third region |
 | Baskets | 3 | 1 second | 10 minutes | Append-only persistence, replicas in two zones |
 | Order search | 3 | Rebuilt | About 6 hours | Reindex from the order database |
 
 : Recovery per store; tiers proposed by the platform team [@ops-handbook-6-6] [@ops-handbook-10-6] [@ops-assumptions] {#tbl-recovery}
 
-The five-minute objective for online sales in @sec-stock is the stock service's, and the stock tables meet it. The order database does not: losing its whole region stops new orders for up to an hour, with up to five minutes of orders to recover from the payment provider's records. The head of digital commerce accepted that risk in writing on 2 December 2027, against the cost of synchronous writes across regions on every order; it is reviewed before each Black Friday [@ops-handbook-18-6] [@ops-assumptions].
+The five-minute objective for online sales in @sec-stock is the stock service's, and the stock tables meet it. The order database does not: losing its whole region stops new orders for up to four hours, with up to five minutes of orders to recover from the payment provider's records. The head of digital commerce accepted that risk in writing on 2 December 2027, against the cost of synchronous writes across regions on every order; it is reviewed before each Black Friday [@ops-handbook-18-6] [@ops-assumptions].
 
 ## Stock when a region is cut off {#sec-stock}
 
-On Black Friday 2027 region B was isolated for **11 minutes**; leadership for its locations moved to the majority in about ten seconds and online sales continued. After the network returned, **187 online orders** were confirmed for items that offline tills in region B had already sold [@ops-handbook-10-6]. Version 1 of the register of copies had no row for the tills' buffer, because nobody had seen it as a copy. It is one: a copy of stock changes, held in the store, with an unbounded lag while the store is cut off. @tbl-copies now lists it.
+On Black Friday 2027 a network partition cut region B off for **11 minutes**, short of a regional outage; leadership for its locations moved to the majority in about ten seconds and online sales continued. After the network returned, **187 online orders** were confirmed for items that offline tills in region B had already sold [@ops-handbook-10-6]. Version 1 of the register of copies had no row for the tills' buffer, because nobody had seen it as a copy. It is one: a copy of stock changes, held in the store, with an unbounded lag while the store is cut off. @tbl-copies now lists it.
 
 While a location that sells offline is cut off, it is **uncertain**. Online reservations for it keep a safety stock of two units per product. The tills send a reconciliation marker when they reconnect; the location returns to normal and the safety stock is lifted [@ops-handbook-10-6].
 

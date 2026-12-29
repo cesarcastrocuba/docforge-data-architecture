@@ -34,8 +34,9 @@ Black Friday on 26 November 2027.
 - **Many demands on one store.** Customer service searches orders by name and postcode, marketing
   wants every basket change, the web shop wants checkout under 80 milliseconds *(handbook 3.6)*.
 - **Stock in two regions.** Available stock is the first enterprise data product, with a freshness of
-  60 seconds from a store sale. After the move to the cloud, a regional failover of the active-passive
-  stock service stopped online sales for 50 minutes on 18 January 2027 *(handbook 10.6; date assumed)*.
+  60 seconds from a store sale. After the move to the cloud, the switch of the active-passive stock
+  service stopped online sales for 50 minutes in the regional failover test of February 2027
+  *(handbook 10.6; test and date assumed)*.
 
 ## 3. Current state
 
@@ -62,7 +63,7 @@ run well, and what each derived copy may get wrong, for how long.
 | Keep baskets fast | Basket reads and writes at peak, 99th percentile | 12,000 a second, under 10 ms *(handbook 3.6)* |
 | Find orders | Order search at peak, 99th percentile; lag behind the order database | 200 a second under 300 ms; at most 30 s *(handbook 3.6)* |
 | Keep stock correct | Reservations per product and location; staleness of product page stock | Correct; under 60 s *(handbook 10.6)* |
-| Survive a region | Online sales during a regional failure of the stock service | Continue; failover under 5 minutes *(handbook 10.6)*. The order database's regional RTO of 1 hour is an accepted risk *(handbook 18.6)* |
+| Survive a region | Online sales during a regional failure of the stock service | Continue; failover under 5 minutes *(handbook 10.6)*. The order database's regional RTO of 4 hours, the tolerance of online ordering, is an accepted risk *(handbook 18.6)* |
 | Stay within the platform | New engine families introduced | None without a decision record *(handbook 3.3)* |
 
 ## 6. Scope
@@ -146,8 +147,8 @@ targets that the handbook does not give are illustrative; `assumptions.yaml` lis
 - **Replicas served the second peak and confused it.** At 11:40 on Black Friday 2027, orders just
   placed were missing from "My orders" because replicas lagged by up to 40 seconds. About 1,650
   duplicate orders were placed before 13:00 *(handbook 5.6)*.
-- **Each system followed its rules; together they oversold.** On the same day a region was isolated
-  for 11 minutes and online sales continued. After it returned, 187 orders were confirmed for items
+- **Each system followed its rules; together they oversold.** On the same day a network partition cut
+  region B off for 11 minutes; it was not a regional outage, and online sales continued. After it returned, 187 orders were confirmed for items
   that offline tills had already sold *(handbook 10.6)*.
 
 Each time the documents had stated a guarantee for one store. The failures came where two of them met.

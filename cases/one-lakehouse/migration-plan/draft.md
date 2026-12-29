@@ -45,7 +45,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-Three divisions report from three analytical platforms: the own stores from a nineteen-year-old on-premises warehouse, the online division from a Hadoop cluster of 2016, the acquired chain from its own cloud warehouse [@olh-handbook-13-6]. The executive committee approved one lakehouse on open tables on 21 June 2027 [@olh-assumptions]. This plan moves the used content of the three platforms into it and switches the platforms off: the cluster by 30 September 2028, the warehouse by 31 October 2028 [@olh-assumptions].
+Three divisions report from three analytical platforms: the own stores from a nineteen-year-old on-premises warehouse, the online division from a Hadoop cluster of 2016, the marketplace division from its own cloud warehouse [@olh-handbook-13-6] [@olh-assumptions]. The executive committee approved one lakehouse on open tables on 21 June 2027 [@olh-assumptions]. This plan moves the used content of the three platforms into it and switches the platforms off: the cluster by 30 September 2028, the warehouse by 31 October 2028 [@olh-assumptions].
 
 **What is not moved is the larger part.** Of about 1,900 warehouse reports, about 640 were used in six months [@olh-handbook-11-6]. Of about 370 terabytes on the cluster, about 150 are used and have an owner [@olh-handbook-12-6]. Of about 4,600 tables on the three platforms, about 2,400 are kept, merged or rebuilt [@olh-handbook-13-6]. Retiring by usage is the plan's main saving and its main risk: it retires whatever usage cannot see. Versions 1.1 to 1.3 each record something it did not see.
 
@@ -57,7 +57,7 @@ Three divisions report from three analytical platforms: the own stores from a ni
 | :--- | :--- | :--- | :--- |
 | On-premises warehouse | About 48 TB; about 600 core tables | About 1,900 reports in two tools; finance's monthly close | Hardware support ends 28 February 2029; query log keeps six months [@olh-handbook-11-6] [@olh-assumptions] |
 | Hadoop cluster, 46 nodes | About 370 TB of data, 1.1 PB raw; about 40% unread in 18 months; customer data in 340 folders | 412 scheduled jobs | Distribution support ends 30 June 2029 [@olh-handbook-12-6] [@olh-assumptions] |
-| Acquired chain's cloud warehouse | Its own sales, products and customers | Its own reports | Contract ends 30 September 2028 [@olh-assumptions] |
+| Marketplace division's cloud warehouse | About 70 TB; its own sales, products and customers | Its own reports | Contract ends 30 September 2028 [@olh-assumptions] |
 
 : The three platforms at the start [@olh-handbook-11-6] [@olh-handbook-12-6] [@olh-assumptions] {#tbl-baseline}
 
@@ -72,11 +72,11 @@ type: dataflow
 id: fig-target
 title: "Three platforms into one lakehouse"
 orientation: portrait
-alt: "The on-premises warehouse, the Hadoop cluster and the acquired chain's cloud warehouse each feed a migration process. The migrations write open tables registered in one catalog. SQL, Spark and the streaming writer read and write the tables through the catalog, which vends credentials. The reporting tool reads through the semantic layer."
+alt: "The on-premises warehouse, the Hadoop cluster and the marketplace division's cloud warehouse each feed a migration process. The migrations write open tables registered in one catalog. SQL, Spark and the streaming writer read and write the tables through the catalog, which vends credentials. The reporting tool reads through the semantic layer."
 elements:
   - {id: wh, kind: external, label: "On-premises warehouse", at: [0, 0]}
   - {id: hd, kind: external, label: "Hadoop cluster", at: [0, 1]}
-  - {id: aq, kind: external, label: "Acquired chain's warehouse", at: [0, 2]}
+  - {id: aq, kind: external, label: "Marketplace warehouse", at: [0, 2]}
   - {id: mig, kind: process, label: "1. Migration by usage", at: [1, 1]}
   - {id: tbl, kind: store, label: "D1 Open tables and catalog", at: [2, 1]}
   - {id: eng, kind: process, label: "2. Query engines", at: [2, 2]}
@@ -105,7 +105,7 @@ relations:
 | :--- | :--- | :--- |
 | Warehouse | Six months of query logs and reporting tool logs | The warehouse's query log keeps six months [@olh-handbook-11-6] [@olh-assumptions] |
 | Cluster | Thirteen months of access logs | Access logs kept for two years; a full year plus one month sees yearly jobs [@olh-handbook-12-6] |
-| Acquired chain | Twelve months of query history | The provider keeps a year [@olh-assumptions] |
+| Marketplace warehouse | Twelve months of query history | The provider keeps a year [@olh-assumptions] |
 | **All, since version 1.3** | **At least 13 months for anything financial or regulatory** | **A report run once a year was invisible to six months (@sec-v13)** |
 
 : Usage windows [@olh-handbook-11-6] [@olh-handbook-12-6] [@olh-assumptions] {#tbl-windows}
@@ -117,13 +117,13 @@ relations:
 | Wave | Dates | Content | Done when |
 | :--- | :--- | :--- | :--- |
 | 1 Foundation | September 2027 to 17 January 2028 | Storage, table format, catalog, credential vending; own stores' core models; available stock table | Own stores' top dashboards within five seconds from the lakehouse |
-| 2 Acquired chain | February to August 2028 | Its tables and reports | Reports reconciled; contract ends 30 September 2028 |
+| 2 Marketplace warehouse | February to July 2028 | Its tables and reports | Reports reconciled; contract ends 30 September 2028 |
 | 3 Hadoop cluster | March to September 2028 | Used data, archive, deletions, jobs; transfer of five weeks; read-only 18 August to 29 September | Cluster off 30 September 2028; disks sanitized and certified |
-| 4 Warehouse reports | October 2027 to October 2028 | Usage analysis in November 2027 over May to October 2027; notices; migration by priority; two monthly closes in parallel, August and September 2028 | Warehouse off 31 October 2028 |
+| 4 Warehouse reports | September 2027 to October 2028 | Usage analysis in November 2027 over May to October 2027; notices; migration by priority; two monthly closes in parallel, August and September 2028 | Warehouse off 31 October 2028 |
 
 : Waves [@olh-handbook-11-6] [@olh-handbook-12-6] [@olh-handbook-13-6] [@olh-assumptions] {#tbl-waves}
 
-All three divisions reported from the lakehouse from the end of August 2028, eleven months after the migration began in September 2027 [@olh-handbook-13-6] [@olh-assumptions]. The warehouse stayed on for two more months, for the parallel closes.
+All three divisions reported from the lakehouse from the end of July 2028, eleven months after the migration began in September 2027 [@olh-handbook-13-6] [@olh-assumptions]. The warehouse stayed on for three more months, for the parallel closes of August and September [@olh-handbook-13-6].
 
 # Dependencies {#sec-dependencies}
 
@@ -144,7 +144,7 @@ Used cluster data is converted to open tables and compacted on the way; uncertai
 | :--- | :--- | :--- |
 | Readers of a table switch | Table owner | Reconciliation passed for the whole history |
 | A division reports from the lakehouse | Head of analytics of the division | Its top dashboards within five seconds; its used reports signed off |
-| Cluster to read-only | Lead data architect | All used data and jobs moved; every access path logged (since version 1.2) |
+| Cluster to read-only | Lead data architect | All used data and jobs moved; every access path logged (since version 1.2; first applied to the warehouse) |
 | Cluster off | Chief data officer | Six weeks read-only without an unresolved request |
 | Warehouse off | Chief financial officer | Two monthly closes in parallel with equal results; retired logic archived (since version 1.3) |
 
@@ -171,7 +171,7 @@ Until a platform is switched off, its readers can return to it within a day: the
 
 # Decommissioning {#sec-decommissioning}
 
-The cluster was frozen read-only for six weeks and switched off on 30 September 2028; its disks were sanitized and certified [@olh-handbook-12-6] [@olh-assumptions]. Of its 412 jobs, 160 were migrated and 252, whose outputs had no readers, were retired. Annual cost for the moved workloads fell from about 610,000 to about 240,000 euros [@olh-handbook-12-6]. The warehouse was switched off on 31 October 2028, and its licence and hardware support of about 780,000 euros a year ended [@olh-handbook-11-6] [@olh-assumptions]. Owners of retired reports were notified twice; objections saved 23 reports [@olh-handbook-11-6].
+The cluster was frozen read-only for six weeks and switched off on 30 September 2028; its disks were sanitized and certified, following NIST's media sanitization guidelines [@olh-handbook-12-6] [@olh-nist-800-88] [@olh-assumptions]. Of its 412 jobs, 160 were migrated and 252, whose outputs had no readers, were retired. Annual cost for the moved workloads fell from about 610,000 to about 240,000 euros [@olh-handbook-12-6]. The warehouse was switched off on 31 October 2028, and its licence and hardware support of about 780,000 euros a year ended [@olh-handbook-11-6] [@olh-assumptions]. Owners of retired reports were notified twice; objections saved 23 reports [@olh-handbook-11-6].
 
 ## A door without a log {#sec-v12}
 

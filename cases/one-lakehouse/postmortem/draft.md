@@ -74,6 +74,20 @@ The cost was small because the deadline was not. Had the request come on the las
 
 : Factors and the information available [@olh-handbook-11-6] [@olh-assumptions] {#tbl-factors}
 
+@fig-window shows the usage window against the report's two runs and the switch-off.
+
+```diagram
+type: timeline
+id: fig-window
+title: "A six-month window and a yearly report"
+alt: "Four moments from November 2027 to December 2028. On 8 November 2027 an analysis of May to October 2027 does not see the yearly report. On 10 January 2028 the report runs for 2027, and a repeat analysis in May 2028 would have seen that run. On 31 October 2028 the warehouse is switched off. On 5 December 2028 the tax department asks for the report."
+items:
+  - {label: "8 Nov 2027", text: "Six months of logs miss the yearly report"}
+  - {label: "10 Jan 2028", text: "Runs for 2027; a repeat in May would see it"}
+  - {label: "31 Oct 2028", text: "Warehouse switched off"}
+  - {label: "5 Dec 2028", text: "Tax asks for the report; day 35"}
+```
+
 # Root Causes {#sec-root_causes}
 
 **The method measured activity in a window and called its absence disuse.** A six-month window sees a monthly report six times and a quarterly report twice. It cannot see a report that a department runs once a year. Financial and regulatory reports follow the calendar of the law, not the calendar of the logs [@olh-handbook-11-6].
@@ -84,7 +98,7 @@ The cost was small because the deadline was not. Had the request come on the las
 
 # Trigger {#sec-trigger}
 
-The tax authority asked in December for the 2027 reconciliation and its working papers, outside the department's usual early-January run, in a routine check [@olh-assumptions].
+The tax authority asked in December, in a routine check, for the 2027 reconciliation at transaction level, with its working papers. The January output did not contain them, so the report had to run again, outside the department's usual early-January run [@olh-assumptions].
 
 # Resolution {#sec-resolution}
 
@@ -110,7 +124,7 @@ A person asked. No monitor could have caught the gap, because nothing ran. The r
 
 - One usage window for all content, set by how long a log was kept.
 - Notices to people, not to departments.
-- One analysis for a wave of thirteen months.
+- One analysis for a wave of fourteen months.
 - Logic left on a server that was about to be switched off.
 
 ## Where we got lucky {#sec-got_lucky}

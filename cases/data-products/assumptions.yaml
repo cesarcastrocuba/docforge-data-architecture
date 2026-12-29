@@ -5,7 +5,7 @@
 case: data-products
 assumptions:
   - id: client-profile
-    value: "Quillmere Retail Group, 220 stores: 180 own and 40 of the acquired Vantmoor chain; one lakehouse since January 2028; the acquired stores' tills still export hourly files through the acquired chain's file transfer server"
+    value: "Quillmere Retail Group, 220 stores: 180 own and 40 of the acquired Vantmoor chain; one lakehouse since January 2028; the 40 acquired stores received a newer group till model in their 2026 store waves; its sales stream integration is not ready, so their tills still export hourly files through a file transfer server that the store systems team runs"
     used_in: [case, reference-arch, readiness, postmortem]
     why: "The handbook leaves the retailer unnamed and gives the 40 stores' separate feed without dates."
     status: proposed

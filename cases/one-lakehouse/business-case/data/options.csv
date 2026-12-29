@@ -1,6 +1,6 @@
 id,name,kind,description,meets,shortlisted,reason,optimism_bias
-O-1,Keep the three platforms,bau,Renew the warehouse licence and refresh its hardware; refresh the Hadoop cluster; keep the acquired chain's cloud warehouse and both reporting tools,,yes,,0
-O-2,Extend the acquired chain's cloud warehouse,do-minimum,Move the warehouse's and the cluster's used data into the cloud warehouse that Vantmoor already runs; keep a separate copy for Spark and streaming,CSF-3;CSF-4;CSF-5,yes,,20
+O-1,Keep the three platforms,bau,Renew the warehouse licence and refresh its hardware; refresh the Hadoop cluster; keep the marketplace division's cloud warehouse and both reporting tools,,yes,,0
+O-2,Extend the marketplace division's cloud warehouse,do-minimum,Move the warehouse's and the cluster's used data into the cloud warehouse that the marketplace division already runs; keep a separate copy for Spark and streaming,CSF-3;CSF-4;CSF-5,yes,,20
 O-3,Federate queries over the three platforms,other,A query federation layer over the three platforms; no migration,CSF-3,no,Fails strategic fit: three copies and both support dates remain; slow joins across platforms,15
 O-4,One lakehouse on open tables,preferred,Object storage with one open table format and one catalog; SQL; Spark and streaming engines on the same tables; one reporting tool,CSF-1;CSF-2;CSF-3;CSF-4;CSF-5,yes,,20
-O-5,Lift and shift all three platforms to the cloud,other,Move the warehouse and the cluster unchanged to cloud machines next to the acquired chain's warehouse,CSF-3,no,Fails strategic fit and value: three copies move with their unused data and personal data in raw folders,25
+O-5,Lift and shift all three platforms to the cloud,other,Move the warehouse and the cluster unchanged to cloud machines next to the marketplace division's warehouse,CSF-3,no,Fails strategic fit and value: three copies move with their unused data and personal data in raw folders,25
