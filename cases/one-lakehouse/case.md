@@ -3,7 +3,7 @@ title: One lakehouse instead of three platforms
 summary: Three divisions report from three analytical platforms, two of them losing support. The business case for one lakehouse on open tables, the plan that retired the warehouse and drained the Hadoop cluster by usage, and the three things usage did not show.
 source:
   title: Data Architecture Handbook
-  url: https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch13-lakehouse-and-open-table-formats.qmd
+  url: https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch13-lakehouse-open-table-formats.qmd
   section: "11.6, 12.6, 13.6"
 ---
 # One lakehouse instead of three platforms

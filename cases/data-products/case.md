@@ -3,7 +3,7 @@ title: Twelve data products and a feed that went quiet
 summary: After the lakehouse, analysts still wait weeks for data. The architecture of the first twelve data products in four domains, a readiness review that checked each product alone, and the two failures that sat between products and between sources.
 source:
   title: Data Architecture Handbook
-  url: https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-and-data-products.qmd
+  url: https://github.com/cesarcastrocuba/handbook-data-architecture/blob/main/manuscript/chapters/ch15-data-mesh-fabric-data-products.qmd
   section: "15.6, 22.6"
 ---
 # Twelve data products and a feed that went quiet
