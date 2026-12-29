@@ -5,6 +5,6 @@
   "summary": "Worked data architecture cases from the Data Architecture Handbook, with the documents a data architecture team writes for each, built with DocForge.",
   "site_url": "https://cesarcastrocuba.github.io/docforge-data-architecture/",
   "licence": "CC-BY-SA-4.0",
-  "docforge": "0.15.0",
+  "docforge": "0.15.2",
   "cases": []
 }
