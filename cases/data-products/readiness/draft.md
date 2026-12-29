@@ -51,7 +51,7 @@ Four items are partial. The finance month-end reports still read the old tables;
 | :--- | :--- |
 | **Products** | Online orders (Commerce); net sales and gross margin (Finance) [@dp-handbook-15-6] |
 | **Output ports** | One lakehouse table each; online orders updated within one hour, the two finance products by 06:00 daily |
-| **Inputs** | The order platform's change feed; the store sales tables, fed by the tills' sales feed for 180 stores and by hourly files for the 40 acquired stores [@dp-handbook-22-6]; the ledger |
+| **Inputs** | The order platform's change feed; the store sales tables, fed by the tills' sales feed for the 220 stores and by hourly files for the 62 franchise shops [@dp-handbook-22-6]; the ledger |
 | **First consumers** | Eleven: finance controlling, the Commerce dashboards, the online trading team and eight analysts' reports [@dp-assumptions] |
 | **Not part of this review** | Available stock, live since 2025; the other nine products; replenishment, which reads the store sales tables directly |
 
@@ -64,11 +64,11 @@ type: dataflow
 id: fig-inputs
 orientation: portrait
 title: "What the first three products read"
-alt: "The order platform's change feed goes to the online orders product. Tills of 180 stores and hourly files from the 40 acquired stores go into the store sales tables. The net sales product reads online orders, the store sales tables and returns from the ledger. The gross margin product reads net sales and the ledger. Consumers read the three output ports."
+alt: "The order platform's change feed goes to the online orders product. Tills of the 220 stores and hourly files from the 62 franchise shops go into the store sales tables. The net sales product reads online orders, the store sales tables and returns from the ledger. The gross margin product reads net sales and the ledger. Consumers read the three output ports."
 elements:
   - {id: orders, kind: external, label: "Order platform", at: [0, 0]}
-  - {id: tills, kind: external, label: "Tills, 180 stores", at: [0, 1]}
-  - {id: files, kind: external, label: "40 acquired stores", at: [0, 2]}
+  - {id: tills, kind: external, label: "Tills, 220 stores", at: [0, 1]}
+  - {id: files, kind: external, label: "62 franchise shops", at: [0, 2]}
   - {id: online, kind: process, label: "Online orders", at: [1, 0]}
   - {id: sales, kind: store, label: "Store sales tables", at: [1, 2]}
   - {id: net, kind: process, label: "Net sales", at: [2, 1]}
@@ -100,7 +100,7 @@ The panel reviewed each product against its own contract. It did not compare two
 
 **Operational excellence** rests on contracts that fail a build. On 12 September a test change that removed a field from online orders failed its pipeline before it reached the port. The panel checked that the measure *net sales*, which appears in two products, had one name in both and a term in the glossary (OE-03). It recorded the item as met.
 
-**Reliability** passes on the evidence of one recomputation: August 2028 of net sales in 40 minutes, with equal results. The catalog shows the freshness of each output port. RE-02 is partial: the store sales tables, which net sales reads, are watched for freshness and row count as a whole. The 40 acquired stores' hourly files come through a separate file transfer, and a gap in them would not change the total much. The panel accepted the item for a product that reports, with observability on more tables in the second year [@dp-handbook-22-6].
+**Reliability** passes on the evidence of one recomputation: August 2028 of net sales in 40 minutes, with equal results. The catalog shows the freshness of each output port. RE-02 is partial: the store sales tables, which net sales reads, are watched for freshness and row count as a whole. The 62 franchise shops' hourly files come through a separate file transfer, and a gap in them would not change the total much. The panel accepted the item for a product that reports, with observability on more tables in the second year [@dp-handbook-22-6].
 
 **Security** needs no condition. All three products are internal and hold no personal fields; consumers can read the output ports only.
 
@@ -140,7 +140,7 @@ The panel attaches three conditions and accepts one item:
 
 Two items the panel closed or accepted turned into the two failures of the programme's second year.
 
-**RE-02.** On Monday, 5 March 2029, the acquired stores' hourly files stopped after a certificate change. Every job succeeded, the row count of the store sales tables looked normal, and the 40 stores' sales were frozen for about 26 hours. Net sales was recomputed. Replenishment, which reads the same tables directly and so was outside this review, ran twice on the frozen data and over-ordered fresh goods [@dp-handbook-22-6] [@dp-assumptions]. The item was accepted for products that report. Its risk lay with a consumer that acts, which the review had placed out of scope. The postmortem DATA-2029-07 has the actions; version 1.1 of the reference architecture adds freshness per source.
+**RE-02.** On Monday, 5 March 2029, the franchise shops' hourly files stopped after a certificate change. Every job succeeded, the row count of the store sales tables looked normal, and the 62 shops' sales were frozen for about 26 hours. Net sales was recomputed. Replenishment, which reads the same tables directly and so was outside this review, ran twice on the frozen data and over-ordered fresh goods [@dp-handbook-22-6] [@dp-assumptions]. The item was accepted for products that report. Its risk lay with a consumer that acts, which the review had placed out of scope. The postmortem DATA-2029-07 has the actions; version 1.1 of the reference architecture adds freshness per source.
 
 **OE-03.** On 19 April 2029 a finance reconciliation found that gross margin and online orders differed on net sales by about 2 % for online channels. Both passed their checks. Commerce computed net sales after returns registered in the web shop; Finance after all returns booked in the ledger, including web orders returned to stores [@dp-handbook-15-6]. The panel had compared the names, which were equal, and not the computations. The glossary now holds one definition of net sales and a separate measure, *web returns*; version 1.2 of the reference architecture requires a glossary measure to be read from the semantic layer's metric or to pass a reconciliation test against it before publication [@dp-handbook-15-6].
 

@@ -28,9 +28,9 @@ questions in February 2028 to the rule for shared measures added in May 2029.
   work in the domains *(handbook 15.6)*.
 - **Four definitions of net sales** in the old reports, which differed by up to 2.7 % *(Data
   Engineering Handbook, 15.6)*.
-- **Forty stores on a separate feed.** Point-of-sale data from the 40 acquired stores comes through
-  a separate integration, in hourly files: their newer till model still exports files *(handbook 22.6;
-  till model assumed)*.
+- **Franchise shops on a separate feed.** Point-of-sale data from the 62 franchise shops comes
+  through a separate integration, in hourly files from the franchisees' own till system *(handbook
+  22.6)*.
 
 ## 3. Current state
 
@@ -124,7 +124,7 @@ illustrative; `assumptions.yaml` lists them.
 - **Two correct products disagreed.** In April 2029 the finance reconciliation found that gross margin
   and online orders differed on net sales by about 2 % for online channels. Each passed its checks; each
   used a different definition *(handbook 15.6)*.
-- **A feed went quiet and every job succeeded.** In March 2029 the 40 acquired stores' sales stopped
+- **A feed went quiet and every job succeeded.** In March 2029 the 62 franchise shops' sales stopped
   arriving for about 26 hours after a certificate change. Load and merge jobs ran and merged nothing;
   dashboards showed a 9 % drop and replenishment over-ordered fresh goods for two days *(handbook 22.6)*.
 - **Later.** Nine of the twelve products were live by January 2030, three in pilot; time to a first
