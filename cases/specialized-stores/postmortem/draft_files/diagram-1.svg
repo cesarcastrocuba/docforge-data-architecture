@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 707.0" width="660.0pt" height="707.0pt" role="img">
+<title>Diagram</title>
+<desc>The cabinet sends readings to the store gateway, which lost its connection and buffered them. When it returned, the gateway sent the readings to the event stream. The stream wrote them to the time-series tables, which recorded the rise. The alarm processor received them behind its watermark and treated them as history, so store staff received no alarm.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="330.0" y1="87.0" x2="330.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,170.0 326.0,162.0 334.0,162.0" fill="#707070"/>
+<line x1="330.0" y1="270.0" x2="330.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,320.0 326.0,312.0 334.0,312.0" fill="#707070"/>
+<line x1="377.3" y1="400.8" x2="533.9" y2="503.0" stroke="#707070" stroke-width="1"/>
+<polygon points="533.9,503.0 525.0,502.0 529.4,495.3" fill="#707070"/>
+<line x1="282.7" y1="400.8" x2="147.3" y2="489.2" stroke="#707070" stroke-width="1"/>
+<polygon points="147.3,489.2 151.8,481.5 156.1,488.2" fill="#707070"/>
+<line x1="100.0" y1="570.0" x2="100.0" y2="653.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,653.0 96.0,645.0 104.0,645.0" fill="#707070"/>
+<rect x="250.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Cabinet 14</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Gateway:</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">buffered 62</text>
+<ellipse cx="330.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Event stream</text>
+<path d="M 640.0,503.0 L 480.0,503.0 L 480.0,537.0 L 640.0,537.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Time-series tables</text>
+<ellipse cx="100.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Alarm</text>
+<text x="100.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">processor</text>
+<rect x="20.0" y="653.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="674.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Store staff</text>
+<text x="365.8" y="131.5" font-size="8.0" text-anchor="middle" fill="#444444">2 to 9 degrees</text>
+<text x="354.8" y="298.0" font-size="8.0" text-anchor="middle" fill="#444444">Sent late</text>
+<text x="465.8" y="439.2" font-size="8.0" text-anchor="middle" fill="#444444">Recorded</text>
+<text x="201.8" y="422.8" font-size="8.0" text-anchor="middle" fill="#444444">Behind</text>
+<text x="201.8" y="432.8" font-size="8.0" text-anchor="middle" fill="#444444">watermark</text>
+<text x="122.6" y="614.5" font-size="8.0" text-anchor="middle" fill="#444444">No alarm</text>
+</g>
+</svg>

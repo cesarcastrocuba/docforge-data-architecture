@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 590.0" width="660.0pt" height="590.0pt" role="img">
+<title>Diagram</title>
+<desc>The customer changes the basket through the basket service, which keeps it in the key-value store and publishes each change. Checkout reads the basket, reserves stock in the home region of the location and writes the order. Change capture reads the order log and writes order events in two lanes. Indexing fills the search index from the priority lane first. Customer service reads search results and, for an order number, the order itself.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="180.0" y1="70.0" x2="270.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,70.0 262.0,74.0 262.0,66.0" fill="#707070"/>
+<line x1="390.0" y1="70.0" x2="480.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,70.0 472.0,74.0 472.0,66.0" fill="#707070"/>
+<line x1="533.9" y1="87.0" x2="377.3" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,189.2 381.8,181.5 386.1,188.2" fill="#707070"/>
+<line x1="270.0" y1="220.0" x2="180.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,220.0 188.0,216.0 188.0,224.0" fill="#707070"/>
+<line x1="390.0" y1="220.0" x2="480.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,220.0 472.0,224.0 472.0,216.0" fill="#707070"/>
+<line x1="560.0" y1="237.0" x2="560.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="560.0,320.0 556.0,312.0 564.0,312.0" fill="#707070"/>
+<line x1="500.0" y1="370.0" x2="410.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="410.0,370.0 418.0,366.0 418.0,374.0" fill="#707070"/>
+<line x1="363.4" y1="391.8" x2="512.7" y2="489.2" stroke="#707070" stroke-width="1"/>
+<polygon points="512.7,489.2 503.9,488.2 508.2,481.5" fill="#707070"/>
+<line x1="500.0" y1="520.0" x2="410.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="410.0,520.0 418.0,516.0 418.0,524.0" fill="#707070"/>
+<line x1="250.0" y1="520.0" x2="180.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,520.0 188.0,516.0 188.0,524.0" fill="#707070"/>
+<rect x="20.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Customer</text>
+<ellipse cx="330.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Basket</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">service</text>
+<path d="M 640.0,53.0 L 480.0,53.0 L 480.0,87.0 L 640.0,87.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Baskets</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Checkout</text>
+<path d="M 180.0,203.0 L 20.0,203.0 L 20.0,237.0 L 180.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Stock tables</text>
+<path d="M 640.0,203.0 L 480.0,203.0 L 480.0,237.0 L 640.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D3 Order database</text>
+<ellipse cx="560.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3. Change</text>
+<text x="560.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">capture</text>
+<path d="M 410.0,348.2 L 250.0,348.2 L 250.0,391.8 L 410.0,391.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D4 Order events, two</text>
+<text x="330.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">lanes</text>
+<ellipse cx="560.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4. Indexing</text>
+<path d="M 410.0,503.0 L 250.0,503.0 L 250.0,537.0 L 410.0,537.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D5 Order search</text>
+<rect x="20.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Customer service</text>
+<text x="225.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">add, remove</text>
+<text x="435.0" y="54.0" font-size="8.0" text-anchor="middle" fill="#444444">item</text>
+<text x="435.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">operations</text>
+<text x="446.7" y="127.4" font-size="8.0" text-anchor="middle" fill="#444444">basket</text>
+<text x="225.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">reserve</text>
+<text x="435.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">order</text>
+<text x="571.6" y="281.5" font-size="8.0" text-anchor="middle" fill="#444444">log</text>
+<text x="455.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">events</text>
+<text x="450.6" y="419.3" font-size="8.0" text-anchor="middle" fill="#444444">priority</text>
+<text x="450.6" y="429.3" font-size="8.0" text-anchor="middle" fill="#444444">first</text>
+<text x="455.0" y="514.0" font-size="8.0" text-anchor="middle" fill="#444444">documents</text>
+<text x="215.0" y="514.0" font-size="8.0" text-anchor="middle" fill="#444444">results</text>
+</g>
+</svg>

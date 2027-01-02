@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 290.0" width="890.0pt" height="290.0pt" role="img">
+<title>Diagram</title>
+<desc>A compromised administrator account encrypts the head-office file servers. Immutable snapshots in a separate backup account are restored into a clean network, where files are restored and scanned at about 38 files a second on average. The clean network writes to new managed file services, which users open department by department.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="180.0" y1="70.0" x2="250.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="250.0,70.0 242.0,74.0 242.0,66.0" fill="#707070"/>
+<line x1="410.0" y1="220.0" x2="500.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="500.0,220.0 492.0,224.0 492.0,216.0" fill="#707070"/>
+<line x1="620.0" y1="220.0" x2="710.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="710.0,220.0 702.0,224.0 702.0,216.0" fill="#707070"/>
+<line x1="790.0" y1="198.2" x2="790.0" y2="87.0" stroke="#707070" stroke-width="1"/>
+<polygon points="790.0,87.0 794.0,95.0 786.0,95.0" fill="#707070"/>
+<rect x="20.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Compromised admin</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">account</text>
+<path d="M 410.0,53.0 L 250.0,53.0 L 250.0,87.0 L 410.0,87.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Head-office file servers</text>
+<path d="M 410.0,203.0 L 250.0,203.0 L 250.0,237.0 L 410.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Immutable snapshots</text>
+<ellipse cx="560.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Clean</text>
+<text x="560.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">network:</text>
+<path d="M 870.0,198.2 L 710.0,198.2 L 710.0,241.8 L 870.0,241.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="790.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">New managed file</text>
+<text x="790.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">services</text>
+<rect x="710.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="790.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Departments</text>
+<text x="215.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">Encrypts</text>
+<text x="455.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Sunday 20:00</text>
+<text x="665.0" y="204.0" font-size="8.0" text-anchor="middle" fill="#444444">About 38</text>
+<text x="665.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">files/s</text>
+<text x="823.6" y="145.6" font-size="8.0" text-anchor="middle" fill="#444444">By department</text>
+</g>
+</svg>

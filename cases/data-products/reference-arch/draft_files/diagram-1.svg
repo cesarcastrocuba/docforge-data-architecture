@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 933.3 498.0" width="933.3pt" height="498.0pt" role="img">
+<title>Diagram</title>
+<desc>Source systems feed the product pipeline through input ports: change feeds and hourly files. The pipeline, built from a golden path, writes the product's output tables in the lakehouse. The contract file is checked at publication against the glossary and policies. The catalog shows the product's owner, contract, consumers and health, which the monitors measure per output port and per source. Consumers such as reports and replenishment read the output port, and replenishment reads freshness before it orders.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="257.3" y="2.0" width="426.0" height="298.0" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<rect x="2.0" y="308.0" width="911.3" height="148.0" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="180.0" y1="70.0" x2="275.3" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="275.3,70.0 267.3,74.0 267.3,66.0" fill="#707070"/>
+<line x1="435.3" y1="70.0" x2="505.3" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="505.3,70.0 497.3,74.0 497.3,66.0" fill="#707070"/>
+<line x1="665.3" y1="70.0" x2="735.3" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="735.3,70.0 727.3,74.0 727.3,66.0" fill="#707070"/>
+<polyline points="275.3,251.8 218.6,251.8 218.6,367.4 180.0,367.4" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,367.4 188.0,363.4 188.0,371.4" fill="#707070"/>
+<line x1="414.0" y1="270.0" x2="414.0" y2="326.0" stroke="#707070" stroke-width="1"/>
+<polygon points="414.0,326.0 410.0,318.0 418.0,318.0" fill="#707070"/>
+<line x1="505.3" y1="376.0" x2="435.3" y2="376.0" stroke="#707070" stroke-width="1"/>
+<polygon points="435.3,376.0 443.3,372.0 443.3,380.0" fill="#707070"/>
+<line x1="180.0" y1="376.0" x2="275.3" y2="376.0" stroke="#707070" stroke-width="1"/>
+<polygon points="275.3,376.0 267.3,380.0 267.3,372.0" fill="#707070"/>
+<line x1="585.3" y1="326.0" x2="585.3" y2="120.0" stroke="#707070" stroke-width="1"/>
+<polygon points="585.3,120.0 589.3,128.0 581.3,128.0" fill="#707070"/>
+<line x1="815.3" y1="326.0" x2="815.3" y2="120.0" stroke="#707070" stroke-width="1"/>
+<polygon points="815.3,120.0 819.3,128.0 811.3,128.0" fill="#707070"/>
+<line x1="622.9" y1="120.0" x2="777.7" y2="326.0" stroke="#707070" stroke-width="1"/>
+<polygon points="777.7,326.0 769.7,322.0 776.1,317.2" fill="#707070"/>
+<rect x="20.0" y="20.0" width="160.0" height="100.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="57.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Source systems</text>
+<text x="100.0" y="69.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="100.0" y="80.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Change feeds, hourly files,</text>
+<text x="100.0" y="91.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">other products</text>
+<rect x="275.3" y="20.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="355.3" y="62.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Product pipeline</text>
+<text x="355.3" y="74.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Golden path]</text>
+<text x="355.3" y="85.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Builds and tests the product</text>
+<rect x="505.3" y="20.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="585.3" y="62.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Output port</text>
+<text x="585.3" y="74.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Lakehouse table]</text>
+<text x="585.3" y="85.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Stable name, versioned</text>
+<rect x="735.3" y="20.0" width="160.0" height="100.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="815.3" y="57.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Consumers</text>
+<text x="815.3" y="69.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="815.3" y="80.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Reports, replenishment, other</text>
+<text x="815.3" y="91.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">products</text>
+<rect x="275.3" y="170.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="355.3" y="207.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Contract</text>
+<text x="355.3" y="219.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: ODCS file]</text>
+<text x="355.3" y="230.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Schema, meaning, quality,</text>
+<text x="355.3" y="241.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">terms</text>
+<rect x="20.0" y="326.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="100.0" y="368.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Publication gate</text>
+<text x="100.0" y="380.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Platform CI]</text>
+<text x="100.0" y="391.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Metrics, policies, schema</text>
+<rect x="275.3" y="326.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="355.3" y="368.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Catalog</text>
+<text x="355.3" y="380.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Shared catalog]</text>
+<text x="355.3" y="391.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Owner, consumers, health</text>
+<rect x="505.3" y="326.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="585.3" y="363.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Monitors</text>
+<text x="585.3" y="375.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Platform</text>
+<text x="585.3" y="386.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">observability]</text>
+<text x="585.3" y="397.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Per port and per source</text>
+<rect x="735.3" y="326.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="815.3" y="363.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Semantic layer</text>
+<text x="815.3" y="375.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Shared metrics]</text>
+<text x="815.3" y="386.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">One definition per shared</text>
+<text x="815.3" y="397.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">measure</text>
+<text x="216.2" y="56.0" font-size="8.0" text-anchor="middle" fill="#444444">Input ports</text>
+<text x="216.2" y="64.4" font-size="6.4" text-anchor="middle" fill="#444444">[Feeds, files]</text>
+<text x="470.3" y="56.0" font-size="8.0" text-anchor="middle" fill="#444444">Writes</text>
+<text x="470.3" y="64.4" font-size="6.4" text-anchor="middle" fill="#444444">[Tables]</text>
+<text x="708.7" y="56.0" font-size="8.0" text-anchor="middle" fill="#444444">Reads</text>
+<text x="708.7" y="64.4" font-size="6.4" text-anchor="middle" fill="#444444">[SQL]</text>
+<text x="239.0" y="336.4" font-size="8.0" text-anchor="middle" fill="#444444">Checked</text>
+<text x="239.0" y="344.8" font-size="6.4" text-anchor="middle" fill="#444444">[CI]</text>
+<rect x="403.2" y="275.0" width="43.6" height="20.0" fill="#FFFFFF"/>
+<text x="425.0" y="284.0" font-size="8.0" text-anchor="middle" fill="#444444">Describes</text>
+<text x="425.0" y="292.4" font-size="6.4" text-anchor="middle" fill="#444444">[Metadata]</text>
+<text x="470.3" y="362.0" font-size="8.0" text-anchor="middle" fill="#444444">Health</text>
+<text x="470.3" y="370.4" font-size="6.4" text-anchor="middle" fill="#444444">[Metrics]</text>
+<text x="227.6" y="386.0" font-size="8.0" text-anchor="middle" fill="#444444">Publishes</text>
+<text x="227.6" y="394.4" font-size="6.4" text-anchor="middle" fill="#444444">[Registration]</text>
+<text x="542.9" y="197.3" font-size="8.0" text-anchor="middle" fill="#444444">Freshness, volume</text>
+<text x="542.9" y="205.7" font-size="6.4" text-anchor="middle" fill="#444444">[Checks]</text>
+<text x="853.3" y="222.0" font-size="8.0" text-anchor="middle" fill="#444444">Shared measures</text>
+<text x="853.3" y="230.4" font-size="6.4" text-anchor="middle" fill="#444444">[SQL]</text>
+<text x="741.4" y="229.8" font-size="8.0" text-anchor="middle" fill="#444444">Reconciled</text>
+<text x="741.4" y="238.2" font-size="6.4" text-anchor="middle" fill="#444444">[Tests]</text>
+<rect x="261.3" y="271.8" width="132.7" height="23.2" fill="none"/>
+<text x="263.3" y="284.0" font-size="9.0" text-anchor="start" fill="#444444">Data product (domain team)</text>
+<text x="263.3" y="294.0" font-size="8.0" text-anchor="start" fill="#444444">[Software System]</text>
+<rect x="6.0" y="427.8" width="98.1" height="23.2" fill="none"/>
+<text x="8.0" y="440.0" font-size="9.0" text-anchor="start" fill="#444444">Self-serve platform</text>
+<text x="8.0" y="450.0" font-size="8.0" text-anchor="start" fill="#444444">[Software System]</text>
+<g class="diagram-legend">
+<rect x="20.0" y="464.0" width="26.0" height="14.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="51.0" y="474.0" font-size="8.0" text-anchor="start" fill="#444444">External Software System</text>
+<rect x="172.6" y="464.0" width="26.0" height="14.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="203.6" y="474.0" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<rect x="259.2" y="465.0" width="26.0" height="12.0" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="290.2" y="474.0" font-size="8.0" text-anchor="start" fill="#444444">Boundary</text>
+<line x1="341.4" y1="471.0" x2="367.4" y2="471.0" stroke="#707070" stroke-width="1"/>
+<polygon points="367.4,471.0 359.4,475.0 359.4,467.0" fill="#707070"/>
+<text x="372.4" y="474.0" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>
