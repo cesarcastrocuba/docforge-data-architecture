@@ -27,20 +27,32 @@ pending:
     - tech-standards
     - value-stream
   diagram_types:
+    - account-hierarchy
+    - bars
     - c4-component
     - c4-context
     - capability-map
     - class-diagram
     - context-map
+    - decision-tree
     - deployment
+    - durations
+    - event-flow
+    - fishbone
     - infra-model
     - layered-view
+    - lineage
     - mindmap
     - module-dependencies
+    - network-map
+    - pipeline
+    - responsibility
     - sequence
+    - star-schema
     - state-machine
     - swimlane
     - units
+    - use-case
     - value-stream
   styles: [outline, cloud]
   icon_packs: [aws, azure, gcp, k8s, concepts]
